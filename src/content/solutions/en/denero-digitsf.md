@@ -1,45 +1,70 @@
 ---
 title: "DENERO DigitSF"
-eyebrow: "Invoice digitalization"
-headline: "DENERO DigitSF – invoices without paper and manual data entry"
-summary: "Digitalization and management of received and issued invoices in one place: collecting documents, reviewing, approving and preparing them for accounting."
-card_summary: "Invoice digitalization and management: collect, approve and prepare invoices for accounting in one place."
+eyebrow: "Invoice recognition"
+headline: "DENERO DigitSF – recognition of received invoices and transfer to accounting"
+summary: "Received invoices are recognized automatically, matched with suppliers, G/L accounts and dimensions, approved and transferred to accounting – without manual data entry."
+card_summary: "Recognition of received invoices: automatic matching with G/L accounts and dimensions, approval and transfer to accounting."
 icon: doc
 order: 2
-seo_title: "DENERO DigitSF – invoice digitalization"
-seo_description: "DENERO DigitSF – digitalization and management of received invoices: collecting, reviewing, approving and preparing documents for accounting in one place."
-highlights_title: "What you can do with DENERO DigitSF"
+seo_title: "DENERO DigitSF – invoice recognition software"
+seo_description: "DENERO DigitSF – recognition of received invoices: supplier templates, matching with G/L accounts and dimensions, approval and transfer to accounting."
+gallery:
+  - src: /sprendimai/denero-digitsf/apzvalga.jpg
+    alt: "DENERO DigitSF overview: pending work, processed invoices chart and automation level"
+    caption: "Overview – what needs your decision, how many invoices were processed and the automation level."
+  - src: /sprendimai/denero-digitsf/saskaitos.jpg
+    alt: "DENERO DigitSF invoice list with recognition accuracy and statuses"
+    caption: "All received invoices with source, recognition accuracy and status – from review to transfer to accounting."
+  - src: /sprendimai/denero-digitsf/tiekeju-sablonai.jpg
+    alt: "DENERO DigitSF supplier templates"
+    caption: "Supplier templates define how to account for a specific supplier's invoices."
+  - src: /sprendimai/denero-digitsf/sablonas.jpg
+    alt: "DENERO DigitSF supplier template settings: G/L account, VAT code, dimensions and approval"
+    caption: "Template settings: by line or single amount, G/L account, VAT code, dimensions and approval method."
+highlights_title: "What DENERO DigitSF does"
 highlights:
-  - title: "Documents in one place"
-    text: "Received invoices are no longer scattered across email and folders – they are all in one system."
-  - title: "Less manual work"
-    text: "Data from documents is prepared for accounting, so there is less retyping and fewer errors."
-  - title: "Review and approval"
-    text: "Responsible staff review and approve documents, and their status is visible."
-  - title: "Search and archive"
-    text: "Find any invoice quickly by supplier, date or amount."
-  - title: "Ready for accounting"
-    text: "Processed documents are passed on for further accounting work."
-  - title: "Secure"
-    text: "Access only for your company's users, encrypted connection."
+  - title: "Automatic recognition"
+    text: "Supplier, VAT code, number, date, payment term, amounts and lines are read from the invoice. Recognition accuracy is shown."
+  - title: "Upload or API"
+    text: "Invoices can be uploaded manually or received automatically via API."
+  - title: "Supplier templates"
+    text: "For each supplier you define how to account for their invoices – subsequent invoices from that supplier are processed automatically."
+  - title: "G/L accounts and dimensions"
+    text: "An invoice is posted by line (matched to items and services) or as a single amount, with VAT code, department, project or vehicle."
+  - title: "Approval"
+    text: "Invoices are approved by a responsible person or automatically by the system when all lines are matched and the amount is within a limit."
+  - title: "Transfer to accounting"
+    text: "Approved invoices are transferred to the accounting system, and failed transfers are visible right away."
+  - title: "Overview and reports"
+    text: "Processed invoices, automation level, time saved and risk alerts in one place."
+  - title: "Teamwork"
+    text: "Multiple users, each sees their own pending approvals."
 steps_title: "How it works"
 steps:
-  - title: "Collect documents."
-    text: "Received invoices are uploaded to DENERO DigitSF."
-  - title: "Review and approve."
-    text: "Check the data and approve the documents."
-  - title: "Pass to accounting."
-    text: "Processed documents are ready for further accounting work."
+  - title: "Invoices arrive."
+    text: "You upload invoices or they are received via API."
+  - title: "The system recognizes them."
+    text: "Data is read, the supplier template is applied, G/L accounts and dimensions are matched."
+  - title: "You review and approve."
+    text: "You only review what the system could not match, or the invoice is approved automatically."
+  - title: "Transferred to accounting."
+    text: "Approved invoices go to the accounting system."
 faq:
   - question: "What is DENERO DigitSF?"
-    answer: "DENERO DigitSF is an invoice digitalization and management solution: received documents are collected in one place, reviewed, approved and prepared for accounting."
+    answer: "DENERO DigitSF is a solution for recognizing received invoices: it reads invoice data automatically, matches it with suppliers, G/L accounts and dimensions, lets you approve and transfers invoices to accounting."
+  - question: "How do invoices get into DENERO DigitSF?"
+    answer: "Invoices can be uploaded manually or received automatically via API."
+  - question: "Can invoices be approved automatically?"
+    answer: "Yes. In the supplier template you can choose approval by a person or automatic approval when all lines are matched and the amount is within a set limit."
+  - question: "What are supplier templates?"
+    answer: "A template defines how to process a specific supplier's invoices: where to post them, which dimensions to assign and whether to approve automatically. Once the template is approved, subsequent invoices from that supplier are processed automatically."
   - question: "Who is DENERO DigitSF for?"
     answer: "Companies and accounting firms that receive many invoices and want to reduce manual data entry."
   - question: "How much does DENERO DigitSF cost?"
-    answer: "The price depends on document volume and your needs. Fill in the enquiry form and we will send you an offer."
+    answer: "The price depends on invoice volume and your needs. Fill in the enquiry form and we will send you an offer."
 ---
-**DENERO DigitSF** helps you get invoices in order: instead of paper, emails and manual retyping – one clear process from receiving a document to preparing it for accounting.
+**DENERO DigitSF** takes over the routine work with received invoices: the system recognizes invoice data, applies the supplier template, assigns G/L accounts and dimensions, and transfers approved invoices to accounting. You only review the exceptions.
 
-It is built for companies and accounting firms that receive many documents every month and want to save time and avoid errors.
+It is built for companies and accounting firms that receive many invoices every month and want to save time and avoid errors.
 
 Want to learn more or see a demo? Fill in the enquiry form below.

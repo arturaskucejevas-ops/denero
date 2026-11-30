@@ -1,45 +1,70 @@
 ---
 title: "DENERO DigitSF"
-eyebrow: "Sąskaitų faktūrų skaitmeninimas"
-headline: "DENERO DigitSF – sąskaitos faktūros be popierių ir rankinio suvedimo"
-summary: "Gautų ir išrašytų sąskaitų faktūrų skaitmeninimas ir valdymas vienoje vietoje: dokumentų surinkimas, peržiūra, tvirtinimas ir paruošimas apskaitai."
-card_summary: "Sąskaitų faktūrų skaitmeninimas ir valdymas: surinkimas, tvirtinimas ir paruošimas apskaitai vienoje vietoje."
+eyebrow: "Sąskaitų atpažinimas"
+headline: "DENERO DigitSF – gautų sąskaitų faktūrų atpažinimas ir perdavimas į apskaitą"
+summary: "Gautos sąskaitos faktūros automatiškai atpažįstamos, susiejamos su tiekėjais, DK sąskaitomis ir dimensijomis, patvirtinamos ir perduodamos į apskaitą – be rankinio duomenų suvedimo."
+card_summary: "Gautų sąskaitų faktūrų atpažinimas: automatinis susiejimas su DK ir dimensijomis, tvirtinimas ir perdavimas į apskaitą."
 icon: doc
 order: 2
-seo_title: "DENERO DigitSF – sąskaitų faktūrų skaitmeninimas"
-seo_description: "DENERO DigitSF – gautų sąskaitų faktūrų skaitmeninimas ir valdymas: dokumentų surinkimas, peržiūra, tvirtinimas ir paruošimas apskaitai vienoje vietoje."
-highlights_title: "Ką galite daryti su DENERO DigitSF"
+seo_title: "DENERO DigitSF – sąskaitų faktūrų atpažinimas"
+seo_description: "DENERO DigitSF – gautų sąskaitų faktūrų atpažinimas: tiekėjų šablonai, susiejimas su DK sąskaitomis ir dimensijomis, tvirtinimas ir perdavimas į apskaitą."
+gallery:
+  - src: /sprendimai/denero-digitsf/apzvalga.jpg
+    alt: "DENERO DigitSF apžvalga: laukiantys darbai, apdorotų sąskaitų grafikas ir automatizavimo lygis"
+    caption: "Apžvalga – kas laukia jūsų sprendimo, kiek sąskaitų apdorota ir koks automatizavimo lygis."
+  - src: /sprendimai/denero-digitsf/saskaitos.jpg
+    alt: "DENERO DigitSF sąskaitų sąrašas su atpažinimo tikslumu ir būsenomis"
+    caption: "Visos gautos sąskaitos su šaltiniu, atpažinimo tikslumu ir būsena – nuo patikrinimo iki perdavimo į apskaitą."
+  - src: /sprendimai/denero-digitsf/tiekeju-sablonai.jpg
+    alt: "DENERO DigitSF tiekėjų šablonai"
+    caption: "Tiekėjų šablonai nusako, kaip apskaityti konkretaus tiekėjo sąskaitas."
+  - src: /sprendimai/denero-digitsf/sablonas.jpg
+    alt: "DENERO DigitSF tiekėjo šablono nustatymai: DK sąskaita, PVM klasifikatorius, dimensijos ir tvirtinimas"
+    caption: "Šablono nustatymai: pagal eilutes ar viena suma, DK sąskaita, PVM klasifikatorius, dimensijos ir tvirtinimo būdas."
+highlights_title: "Ką daro DENERO DigitSF"
 highlights:
-  - title: "Dokumentai vienoje vietoje"
-    text: "Gautos sąskaitos faktūros nebesimėto el. pašte ir aplankuose – visos vienoje sistemoje."
-  - title: "Mažiau rankinio darbo"
-    text: "Duomenys iš dokumentų paruošiami apskaitai, todėl mažiau perrašymo ir klaidų."
-  - title: "Peržiūra ir tvirtinimas"
-    text: "Atsakingi darbuotojai peržiūri ir patvirtina dokumentus, matoma jų būsena."
-  - title: "Paieška ir archyvas"
-    text: "Bet kurią sąskaitą greitai rasite pagal tiekėją, datą ar sumą."
-  - title: "Paruošta apskaitai"
-    text: "Sutvarkyti dokumentai perduodami tolesniam apskaitos darbui."
-  - title: "Saugu"
-    text: "Prieiga tik jūsų įmonės naudotojams, šifruotas ryšys."
+  - title: "Automatinis atpažinimas"
+    text: "Iš sąskaitos nuskaitomas tiekėjas, PVM kodas, numeris, data, mokėjimo terminas, sumos ir eilutės. Matomas atpažinimo tikslumas."
+  - title: "Įkėlimas arba API"
+    text: "Sąskaitas galima įkelti rankiniu būdu arba gauti automatiškai per API."
+  - title: "Tiekėjų šablonai"
+    text: "Kiekvienam tiekėjui nustatoma, kaip apskaityti jo sąskaitas – kitos to tiekėjo sąskaitos apdorojamos automatiškai."
+  - title: "DK sąskaitos ir dimensijos"
+    text: "Sąskaita apskaitoma pagal eilutes (susiejant su prekėmis ir paslaugomis) arba viena suma, su PVM klasifikatoriumi, padaliniu, projektu ar automobiliu."
+  - title: "Tvirtinimas"
+    text: "Sąskaitas tvirtina atsakingas žmogus arba sistema automatiškai, kai visos eilutės susietos ir suma neviršija ribos."
+  - title: "Perdavimas į apskaitą"
+    text: "Patvirtintos sąskaitos perduodamos į apskaitos sistemą, o nepavykę perdavimai matomi iš karto."
+  - title: "Apžvalga ir ataskaitos"
+    text: "Apdorotų sąskaitų kiekis, automatizavimo lygis, sutaupytas laikas ir rizikos įspėjimai vienoje vietoje."
+  - title: "Komandos darbas"
+    text: "Keli naudotojai, kiekvienas mato savo laukiančius tvirtinimus."
 steps_title: "Kaip tai veikia"
 steps:
-  - title: "Surinkite dokumentus."
-    text: "Gautos sąskaitos faktūros sukeliamos į DENERO DigitSF."
-  - title: "Peržiūrėkite ir patvirtinkite."
-    text: "Patikrinkite duomenis ir patvirtinkite dokumentus."
-  - title: "Perduokite apskaitai."
-    text: "Sutvarkyti dokumentai paruošti tolesniam apskaitos darbui."
+  - title: "Sąskaitos atkeliauja."
+    text: "Įkeliate sąskaitas arba jos gaunamos per API."
+  - title: "Sistema atpažįsta."
+    text: "Nuskaitomi duomenys, pritaikomas tiekėjo šablonas, susiejamos DK sąskaitos ir dimensijos."
+  - title: "Patikrinate ir patvirtinate."
+    text: "Peržiūrite tik tai, ko sistema negalėjo susieti, arba sąskaita patvirtinama automatiškai."
+  - title: "Perduodama į apskaitą."
+    text: "Patvirtintos sąskaitos keliauja į apskaitos sistemą."
 faq:
   - question: "Kas yra DENERO DigitSF?"
-    answer: "DENERO DigitSF – sąskaitų faktūrų skaitmeninimo ir valdymo sprendimas: gauti dokumentai surenkami vienoje vietoje, peržiūrimi, tvirtinami ir paruošiami apskaitai."
+    answer: "DENERO DigitSF – gautų sąskaitų faktūrų atpažinimo sprendimas: automatiškai nuskaito sąskaitos duomenis, susieja juos su tiekėjais, DK sąskaitomis ir dimensijomis, leidžia patvirtinti ir perduoda sąskaitas į apskaitą."
+  - question: "Kaip sąskaitos patenka į DENERO DigitSF?"
+    answer: "Sąskaitas galima įkelti rankiniu būdu arba gauti automatiškai per API."
+  - question: "Ar sąskaitas galima tvirtinti automatiškai?"
+    answer: "Taip. Tiekėjo šablone galima nustatyti, kad sąskaitas tvirtintų žmogus arba sistema automatiškai, kai visos eilutės susietos ir suma neviršija nustatytos ribos."
+  - question: "Kas yra tiekėjų šablonai?"
+    answer: "Šablonas nusako, kaip apdoroti konkretaus tiekėjo sąskaitas: kur jas apskaityti, kokias dimensijas priskirti ir ar tvirtinti automatiškai. Patvirtinus šabloną, kitos to tiekėjo sąskaitos apdorojamos automatiškai."
   - question: "Kam skirtas DENERO DigitSF?"
     answer: "Įmonėms ir buhalterinės apskaitos įmonėms, kurios gauna daug sąskaitų faktūrų ir nori sumažinti rankinį duomenų suvedimą."
   - question: "Kiek kainuoja DENERO DigitSF?"
-    answer: "Kaina priklauso nuo dokumentų kiekio ir poreikių. Užpildykite užklausos formą – atsiųsime pasiūlymą."
+    answer: "Kaina priklauso nuo sąskaitų kiekio ir poreikių. Užpildykite užklausos formą – atsiųsime pasiūlymą."
 ---
-**DENERO DigitSF** padeda sutvarkyti sąskaitas faktūras: vietoj popierių, el. laiškų ir rankinio duomenų perrašymo – vienas aiškus procesas nuo dokumento gavimo iki jo paruošimo apskaitai.
+**DENERO DigitSF** perima rutininį gautų sąskaitų faktūrų darbą: sistema atpažįsta sąskaitos duomenis, pritaiko tiekėjo šabloną, priskiria DK sąskaitas ir dimensijas, o patvirtintas sąskaitas perduoda į apskaitą. Jums lieka peržiūrėti tik išimtis.
 
-Sprendimas skirtas įmonėms ir buhalterinės apskaitos įmonėms, kurios kas mėnesį gauna daug dokumentų ir nori sutaupyti laiko bei išvengti klaidų.
+Sprendimas skirtas įmonėms ir buhalterinės apskaitos įmonėms, kurios kas mėnesį gauna daug sąskaitų ir nori sutaupyti laiko bei išvengti klaidų.
 
 Norite sužinoti daugiau ar pamatyti demonstraciją? Užpildykite užklausos formą žemiau.
