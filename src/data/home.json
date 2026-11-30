@@ -3,7 +3,7 @@
     "services_title": "Paslaugos",
     "services_text": "Be DENERO sprendimų, padedame įmonėms su sistemų integracijomis, duomenų analitika, programėlėmis, svetainėmis ir CRM.",
     "solutions_title": "Sprendimai",
-    "solutions_text": "DENERO produktai verslui: DENERO Apskaita, DENERO PBI, DENERO DigitSF ir individualūs sprendimai.",
+    "solutions_text": "DENERO produktai verslui: DENERO Apskaita, DENERO DigitSF, DENERO PBI, DENERO CRM, DENERO Task ir individualūs sprendimai.",
     "why_title": "Kodėl verta rinktis DENERO",
     "why_items": [
       {
@@ -42,13 +42,13 @@
       "Azure Cloud",
       "Excel / VBA"
     ],
-    "solutions_seo_title": "DENERO sprendimai: Apskaita, Power BI ataskaitos ir kt."
+    "solutions_seo_title": "DENERO sprendimai: Apskaita, DigitSF, CRM, Task, Power BI"
   },
   "en": {
     "services_title": "Services",
     "services_text": "Alongside DENERO solutions, we help companies with system integrations, data analytics, apps, websites and CRM.",
     "solutions_title": "Solutions",
-    "solutions_text": "DENERO products for business: DENERO Apskaita, DENERO PBI, DENERO DigitSF and custom solutions.",
+    "solutions_text": "DENERO products for business: DENERO Apskaita, DENERO DigitSF, DENERO PBI, DENERO CRM, DENERO Task and custom solutions.",
     "why_title": "Why choose DENERO",
     "why_items": [
       {
@@ -87,6 +87,6 @@
       "Azure Cloud",
       "Excel / VBA"
     ],
-    "solutions_seo_title": "DENERO solutions: accounting software, Power BI reports"
+    "solutions_seo_title": "DENERO solutions: accounting, DigitSF, CRM, Task, Power BI"
   }
 }

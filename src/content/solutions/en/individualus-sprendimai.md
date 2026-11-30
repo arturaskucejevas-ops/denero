@@ -2,7 +2,7 @@
 title: "Custom solutions"
 summary: "Solutions built around your business needs. Information coming soon – interested? Write to us."
 icon: code
-order: 5
+order: 7
 coming_soon: true
 seo_title: "Custom Business Solutions"
 seo_description: "Custom DENERO solutions built around your business needs. Information coming soon; you can send an enquiry now."

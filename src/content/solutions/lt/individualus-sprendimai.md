@@ -2,7 +2,7 @@
 title: "Individualūs sprendimai"
 summary: "Sprendimai, sukurti pagal jūsų verslo poreikius. Informacija ruošiama – domina? Parašykite mums."
 icon: code
-order: 5
+order: 7
 coming_soon: true
 seo_title: "Individualūs verslo sprendimai"
 seo_description: "Individualūs DENERO sprendimai pagal jūsų verslo poreikius. Informacija ruošiama, užklausą galite pateikti jau dabar."

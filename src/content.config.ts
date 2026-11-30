@@ -5,7 +5,7 @@ import { z } from 'astro/zod';
 const offering = z.object({
   title: z.string(),
   summary: z.string(),
-  icon: z.enum(['shield', 'cloud', 'chart', 'cog', 'code', 'users', 'network', 'lock', 'database', 'support', 'doc']).default('cog'),
+  icon: z.enum(['shield', 'cloud', 'chart', 'cog', 'code', 'users', 'network', 'lock', 'database', 'support', 'doc', 'task']).default('cog'),
   order: z.number().default(100),
   seo_title: z.string().optional(),
   seo_description: z.string().optional(),

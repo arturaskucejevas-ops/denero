@@ -2,7 +2,7 @@
 title: "Kiti sprendimai"
 summary: "Kiti DENERO sprendimai verslui. Informacija ruošiama – domina? Parašykite mums."
 icon: network
-order: 4
+order: 6
 coming_soon: true
 seo_title: "Kiti DENERO sprendimai"
 seo_description: "Kiti DENERO sprendimai verslui. Informacija ruošiama, užklausą galite pateikti jau dabar."
