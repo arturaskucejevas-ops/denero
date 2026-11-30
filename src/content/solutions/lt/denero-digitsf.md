@@ -19,8 +19,8 @@ gallery:
     alt: "DENERO DigitSF tiekėjų šablonai"
     caption: "Tiekėjų šablonai nusako, kaip apskaityti konkretaus tiekėjo sąskaitas."
   - src: /sprendimai/denero-digitsf/sablonas.jpg
-    alt: "DENERO DigitSF tiekėjo šablono nustatymai: DK sąskaita, PVM klasifikatorius, dimensijos ir tvirtinimas"
-    caption: "Šablono nustatymai: pagal eilutes ar viena suma, DK sąskaita, PVM klasifikatorius, dimensijos ir tvirtinimo būdas."
+    alt: "DENERO DigitSF tiekėjo šablonas: sąskaitos eilučių susiejimas su prekėmis ir paslaugomis, DK sąskaita ir PVM klasifikatorius"
+    caption: "Tiekėjo šablonas: sąskaitos eilutės automatiškai susiejamos su prekių ir paslaugų registru, nesusietoms – numatytoji DK sąskaita."
 highlights_title: "Ką daro DENERO DigitSF"
 highlights:
   - title: "Automatinis atpažinimas"

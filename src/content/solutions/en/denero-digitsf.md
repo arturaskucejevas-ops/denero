@@ -19,8 +19,8 @@ gallery:
     alt: "DENERO DigitSF supplier templates"
     caption: "Supplier templates define how to account for a specific supplier's invoices."
   - src: /sprendimai/denero-digitsf/sablonas.jpg
-    alt: "DENERO DigitSF supplier template settings: G/L account, VAT code, dimensions and approval"
-    caption: "Template settings: by line or single amount, G/L account, VAT code, dimensions and approval method."
+    alt: "DENERO DigitSF supplier template: invoice lines matched to items and services, G/L account and VAT code"
+    caption: "Supplier template: invoice lines are matched automatically to the items and services register, unmatched lines go to the default G/L account."
 highlights_title: "What DENERO DigitSF does"
 highlights:
   - title: "Automatic recognition"
