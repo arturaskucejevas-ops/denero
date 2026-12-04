@@ -305,6 +305,10 @@
       {
         "q": "Kaip prisijungti prie DENERO Apskaitos?",
         "a": "Sistema veikia naršyklėje adresu apskaita.denero.eu – nieko diegti nereikia."
+      },
+      {
+        "q": "Ar yra DENERO Apskaitos vaizdo instrukcijos?",
+        "a": "Taip. Svetainėje denero.eu skiltyje „Vaizdo pamokos“ rasite trumpas, iki minutės trunkančias instrukcijas: PVM sąskaitos išrašymas, periodinės sąskaitos iš sutarčių, pirkimai ir apmokėjimai, skolos, prekių nurašymas ir pajamavimas, ilgalaikis turtas ir nusidėvėjimas."
       }
     ],
     "trial_badge": "1 mėnuo nemokamai",

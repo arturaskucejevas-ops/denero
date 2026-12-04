@@ -1,0 +1,150 @@
+{
+  "topics": [
+    { "id": "pardavimai", "title": "Pardavimai ir skolos" },
+    { "id": "pirkimai", "title": "Pirkimai" },
+    { "id": "atsargos", "title": "Atsargos" },
+    { "id": "turtas", "title": "Ilgalaikis turtas" },
+    { "id": "darbas", "title": "Darbas su sistema" }
+  ],
+  "videos": [
+    {
+      "slug": "pvm-saskaitos-israsymas",
+      "youtube": "4B_VIM-QT74", "short": true, "topic": "pardavimai", "featured": 1,
+      "date": "2026-11-30", "duration": "PT35S",
+      "title": "Kaip išrašyti PVM sąskaitą faktūrą per 30 sekundžių",
+      "lead": "PVM sąskaita faktūra DENERO Apskaitoje išrašoma greičiau nei per 30 sekundžių – pirkėjo rekvizitai užsipildo patys, PVM paskaičiuojamas automatiškai, o PDF gaunate iškart.",
+      "steps": [
+        "Spauskite „Nauja pardavimo sąskaita“.",
+        "Pasirinkite pirkėją – rekvizitai, adresas ir mokėjimo terminas užsipildo patys.",
+        "Pridėkite prekę ar paslaugą – kaina įrašoma iš kortelės, PVM paskaičiuojamas automatiškai.",
+        "Išsaugokite – iškart turite PDF sąskaitą."
+      ],
+      "note": "Laikmatis vaizdo įraše rodo tikrą laiką – 25 sekundės."
+    },
+    {
+      "slug": "periodines-saskaitos-is-sutarciu",
+      "youtube": "s8_7T7iL9Xc", "short": true, "topic": "pardavimai", "featured": 3,
+      "date": "2026-11-30", "duration": "PT32S",
+      "title": "Periodinės sąskaitos iš sutarčių – visos vienu paspaudimu",
+      "lead": "Kas mėnesį išrašote tas pačias sąskaitas nuomininkams, prenumeratoriams ar nuolatiniams klientams? DENERO Apskaitoje jos suformuojamos iš sutarčių – visos iš karto.",
+      "steps": [
+        "Pradžios ekrane matote, kiek sąskaitų pagal sutartis dar neišrašyta.",
+        "Spauskite „Formuoti SF“ ir nurodykite datą.",
+        "Peržiūrėkite – sąskaitos sugrupuotos pagal sutartis ir objektus.",
+        "Vienu paspaudimu gaunate paruoštus sąskaitų juodraščius."
+      ],
+      "note": "Vaizdo įraše – 6 sąskaitos per 22 sekundes."
+    },
+    {
+      "slug": "skolos-ir-gautinos-sumos",
+      "youtube": "sHv8Am-Jmhk", "short": true, "topic": "pardavimai", "featured": 4,
+      "date": "2026-12-02", "duration": "PT29S",
+      "title": "Kas jums skolingas? Gautinos sumos ir skolų suderinimo aktas",
+      "lead": "DENERO Apskaitoje iškart matote, kas jums skolingas ir kiek dienų vėluoja mokėjimas – be Excel lentelių. Skolų suderinimo aktą PDF formatu gaunate vienu paspaudimu.",
+      "steps": [
+        "Pradžios ekrane matote neapmokėtų pardavimo sąskaitų sumą.",
+        "Gautinų sumų sąraše vėluojančios sąskaitos pažymėtos raudonai.",
+        "Pirkėjų skolos suskirstytos pagal vėlavimo laikotarpius: 1–30, 31–60, 61–90 ir daugiau nei 90 dienų.",
+        "Skolų suderinimo aktą PDF formatu suformuojate vienu paspaudimu."
+      ]
+    },
+    {
+      "slug": "pirkimo-saskaita-ir-apmokejimas",
+      "youtube": "qWwICuoGtFs", "short": true, "topic": "pirkimai", "featured": 2,
+      "date": "2026-11-30", "duration": "PT44S",
+      "title": "Tiekėjo sąskaita: nuo įvedimo iki apmokėjimo",
+      "lead": "Gavote tiekėjo sąskaitą? Parodome visą eigą DENERO Apskaitoje – nuo pirkimo sąskaitos įvedimo iki apmokėjimo, su DK įrašų peržiūra prieš registruojant.",
+      "steps": [
+        "Sukurkite naują pirkimo sąskaitą: tiekėjas, tiekėjo SF Nr., data.",
+        "Pridėkite paslaugą – kaina paimama iš prekės kortelės.",
+        "Registravimo peržiūroje matote DK įrašus (Debetas = Kreditas) dar prieš registruodami.",
+        "„Mokėtinos sumos“ → „Apmokėti“ – mokėjimas užregistruotas.",
+        "Sąskaita apmokėta ir dingsta iš mokėtinų sumų sąrašo."
+      ],
+      "note": "Vaizdo įrašas pagreitintas 1,5 karto."
+    },
+    {
+      "slug": "ilgalaikis-turtas-is-pirkimo-saskaitos",
+      "youtube": "fo_nkwQIF4c", "short": false, "topic": "turtas",
+      "date": "2026-11-30", "duration": "PT45S",
+      "title": "Ilgalaikio turto kortelė tiesiai iš pirkimo sąskaitos",
+      "lead": "Ilgalaikio turto (IT) kortelę sukuriate tiesiai iš pirkimo sąskaitos – atskirai jos kurti nereikia. Įsigijimas iškart užregistruojamas abiejose knygose (VAS ir PMĮ).",
+      "steps": [
+        "Sukurkite naują pirkimo sąskaitą: tiekėjas, SF Nr., data, padalinys.",
+        "Eilutės tipą pasirinkite „IT“.",
+        "„…“ → „Naujas ilgalaikis turtas“ ir pasirinkite IT grupę (pvz., kompiuterinė technika).",
+        "Įveskite aprašymą, kainą ir PVM kodą.",
+        "Išsaugokite ir registruokite – IT kortelė sukuriama automatiškai.",
+        "Nauja kortelė jau ilgalaikio turto sąraše, su įsigijimu abiejose knygose (VAS ir PMĮ)."
+      ],
+      "note": "Vaizdo įrašas pagreitintas 1,25 karto."
+    },
+    {
+      "slug": "nusidevejimo-skaiciavimas",
+      "youtube": "iJrXUKfNITA", "short": false, "topic": "turtas",
+      "date": "2026-11-30", "duration": "PT40S",
+      "title": "Mėnesio nusidėvėjimas abiem knygoms (VAS ir PMĮ) vienu dokumentu",
+      "lead": "Ilgalaikio turto nusidėvėjimas DENERO Apskaitoje apskaičiuojamas abiem knygoms – VAS ir PMĮ – vienu dokumentu, be Excel. Praleisti mėnesiai skaičiuojami iš eilės, o užregistruotą dokumentą galima atšaukti.",
+      "steps": [
+        "„Ilgalaikis turtas“ → „Nusidėvėjimo skaičiavimas“ → „Naujas“.",
+        "Nurodykite mėnesį.",
+        "Spauskite „Skaičiuoti“ – sumos apskaičiuojamos kiekvienam turtui.",
+        "Registravimo peržiūroje patikrinkite DK įrašus ir registruokite.",
+        "Nusidėvėjimas užregistruotas ir pateko į didžiąją knygą."
+      ]
+    },
+    {
+      "slug": "prekiu-nurasymas",
+      "youtube": "ZM-STDnukIQ", "short": false, "topic": "atsargos",
+      "date": "2026-11-30", "duration": "PT41S",
+      "title": "Prekių nurašymas: sugadinta prekė, pasibaigęs galiojimas, trūkumas",
+      "lead": "Kaip DENERO Apskaitoje nurašyti prekes – sugadintas, pasibaigusio galiojimo, dėl natūralios netekties ar inventorizacijos trūkumo. Savikaina apskaičiuojama automatiškai, DK įrašai sukuriami patvirtinus.",
+      "steps": [
+        "„Atsargos“ → „Prekių nurašymai“ → „Naujas“.",
+        "Pasirinkite sandėlį ir nurašymo priežastį.",
+        "Pridėkite prekę ir kiekį.",
+        "Nurodykite padalinį.",
+        "Išsaugokite ir pateikite tvirtinti.",
+        "Patvirtinkite – savikaina apskaičiuojama pagal prekės savikainos metodą (FIFO, LIFO ar konkreti kaina), DK įrašai sukurti."
+      ]
+    },
+    {
+      "slug": "prekiu-pajamavimas",
+      "youtube": "HYoCYfhxhGo", "short": false, "topic": "atsargos",
+      "date": "2026-11-30", "duration": "PT41S",
+      "title": "Prekių pajamavimas į sandėlį: perteklius ir rastos prekės",
+      "lead": "Kaip DENERO Apskaitoje pajamuoti prekes į sandėlį, pavyzdžiui, rastas neapskaitytas prekes ar inventorizacijos perteklių. Vieneto savikaina pasiūloma automatiškai.",
+      "steps": [
+        "„Atsargos“ → „Prekių pajamavimai“ → „Naujas“.",
+        "Pasirinkite sandėlį ir priežastį.",
+        "Pridėkite prekę ir kiekį – vieneto savikaina pasiūloma automatiškai.",
+        "Nurodykite padalinį.",
+        "Išsaugokite ir pateikite tvirtinti.",
+        "Patvirtinkite – prekės pajamuotos, DK įrašai sukurti."
+      ]
+    },
+    {
+      "slug": "sarasai-filtrai-ir-rodiniai",
+      "youtube": "OvAJo9WJ6pQ", "short": false, "topic": "darbas",
+      "date": "2026-11-30", "duration": "PT1M",
+      "title": "Sąrašai per minutę: paieška, filtrai, stulpeliai ir rodiniai",
+      "lead": "Viskas apie sąrašus DENERO Apskaitoje per vieną minutę: greita paieška, filtrai, rūšiavimas, stulpelių tvarkymas ir savų rodinių išsaugojimas.",
+      "steps": [
+        "Greita paieška visuose laukuose.",
+        "Paieška tik pasirinktame lauke (pvz., tik „Nr.“).",
+        "Filtrų skydelis, pvz., tik prekės ir tik neužblokuotos.",
+        "Filtrų žymos – „×“ pašalina vieną filtrą.",
+        "Rūšiavimas paspaudus stulpelio antraštę.",
+        "„Rodinys“ → „Stulpeliai“: laukų rodymas ir slėpimas.",
+        "Lauko tempimas už rankenėlės.",
+        "Perkėlimas mygtukais ↑ ↓.",
+        "Pirmųjų stulpelių įšaldymas ir numatytasis rūšiavimas.",
+        "Išdėstymas išsaugomas automatiškai.",
+        "Filtrų išsaugojimas kaip rodinio.",
+        "Perjungimas tarp „Visi įrašai“ ir savo rodinio.",
+        "„Atkurti numatytąjį išdėstymą“ – grįžimas į pradinį vaizdą."
+      ],
+      "note": "Vaizdo įrašas pagreitintas 1,3 karto."
+    }
+  ]
+}

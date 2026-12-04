@@ -1,5 +1,6 @@
 import settings from '../data/settings.json';
 import ap from '../data/apskaita.json';
+import { videos, videoPath, watchUrl, humanDuration } from './videos';
 import testimonials from '../data/testimonials.json';
 import { routes, detailPath, type Lang } from './ui';
 import { getOfferings, getPage, slugOf } from './content';
@@ -81,6 +82,9 @@ export async function buildLlmsTxt(site: URL) {
     }
     out.push('');
   }
+  out.push('## DENERO Apskaita – vaizdo pamokos (LT)', '', `- [Visos pamokos](${abs('/apskaita/pamokos/', site)})`);
+  for (const v of videos) out.push(`- [${v.title}](${abs(videoPath(v), site)}) (${humanDuration(v.duration)}): ${v.lead}`);
+  out.push('');
   out.push('## Puslapiai / Pages', '');
   out.push(`- [Apie mus](${abs(routes.about.lt, site)})`, `- [About us](${abs(routes.about.en, site)})`);
   out.push(`- [Kontaktai](${abs(routes.contact.lt, site)})`, `- [Contact](${abs(routes.contact.en, site)})`);
@@ -95,6 +99,14 @@ export async function buildLlmsFull(site: URL) {
     const about = await getPage(lang, 'about');
     out.push(`# ${lt ? 'Lietuvių kalba' : 'English'}`, '');
     out.push(...apskaitaBlock(lang, site));
+    if (lt) {
+      out.push('## DENERO Apskaita – vaizdo pamokos', `URL: ${abs('/apskaita/pamokos/', site)}`, '');
+      for (const v of videos) {
+        out.push(`### ${v.title}`, `URL: ${abs(videoPath(v), site)} · YouTube: ${watchUrl(v)} · ${humanDuration(v.duration)}`, '', v.lead, '');
+        v.steps.forEach((st, i) => out.push(`${i + 1}. ${st}`));
+        out.push('');
+      }
+    }
     out.push(`## ${about.data.title}`, `URL: ${abs(routes.about[lang], site)}`, '');
     if (about.data.lead) out.push(about.data.lead, '');
     out.push((about.body ?? '').trim(), '');

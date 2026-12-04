@@ -1,0 +1,57 @@
+---
+import Base from '../../../layouts/Base.astro';
+import VideoCard from '../../../components/VideoCard.astro';
+import ap from '../../../data/apskaita.json';
+import { routes, t } from '../../../i18n/ui';
+import { videos, topics, tutorialsPath, videoPath, videoLd } from '../../../i18n/videos';
+const tr = t('lt');
+const site = Astro.site!;
+const title = 'DENERO Apskaita – vaizdo pamokos ir instrukcijos';
+const description = 'Trumpos DENERO Apskaitos vaizdo instrukcijos: PVM sąskaitų išrašymas, pirkimai, skolos, atsargos, ilgalaikis turtas ir nusidėvėjimas – žingsnis po žingsnio.';
+const listLd = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: title,
+  itemListElement: videos.map((v, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(videoPath(v), site).href, name: v.title })),
+};
+const crumbs = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'DENERO Apskaita', item: new URL('/', site).href },
+    { '@type': 'ListItem', position: 2, name: 'Vaizdo pamokos', item: new URL(tutorialsPath, site).href },
+  ],
+};
+---
+<Base lang="lt" title={title} description={description} alternates={{ lt: tutorialsPath }} jsonLd={[listLd, crumbs, ...videos.map((v) => videoLd(v, site))]}>
+  <section class="hero page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={routes.home.lt}>{tr('nav.apskaita')}</a> / Vaizdo pamokos</nav>
+      <span class="eyebrow">DENERO Apskaita</span>
+      <h1>Vaizdo pamokos</h1>
+      <p>Trumpos instrukcijos, kaip DENERO Apskaitoje atlikti kasdienius darbus – nuo PVM sąskaitos išrašymo iki nusidėvėjimo skaičiavimo. Kiekviena pamoka trunka iki minutės.</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href={ap.login_url}>Išbandyti nemokamai</a>
+      </div>
+    </div>
+  </section>
+  {topics.map((tp, i) => {
+    const list = videos.filter((v) => v.topic === tp.id);
+    return list.length > 0 && (
+      <section class={`section ${i % 2 ? 'section--soft' : ''}`} aria-labelledby={`t-${tp.id}`}>
+        <div class="container">
+          <div class="section-head"><h2 id={`t-${tp.id}`}>{tp.title}</h2></div>
+          <div class="vgrid">{list.map((v) => <VideoCard video={v} />)}</div>
+        </div>
+      </section>
+    );
+  })}
+  <section class="section section--flush">
+    <div class="container">
+      <div class="cta-band">
+        <div><h2>Išbandykite DENERO Apskaitą patys</h2><p>Demo įmonė – 1 mėnesį nemokamai, registruotis nereikia.</p></div>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href={ap.login_url}>Išbandyti nemokamai</a>
+          <a class="btn btn--ghost" href={`${routes.home.lt}#planai`}>Planai ir kainos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

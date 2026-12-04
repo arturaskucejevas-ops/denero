@@ -49,3 +49,22 @@
     });
   });
 })();
+
+// YouTube grotuvas: įkeliamas tik paspaudus (youtube-nocookie, be slapukų iki paspaudimo)
+(function () {
+  document.querySelectorAll('.yt-btn[data-yt]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var id = btn.getAttribute('data-yt');
+      if (!/^[A-Za-z0-9_-]{6,20}$/.test(id)) return;
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1';
+      f.title = btn.getAttribute('data-yt-title') || 'YouTube';
+      f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.className = 'yt-frame';
+      btn.replaceWith(f);
+      f.focus();
+    });
+  });
+})();

@@ -1,0 +1,72 @@
+---
+import Base from '../../../layouts/Base.astro';
+import VideoPlayer from '../../../components/VideoPlayer.astro';
+import VideoCard from '../../../components/VideoCard.astro';
+import ap from '../../../data/apskaita.json';
+import { routes, t } from '../../../i18n/ui';
+import { videos, topics, tutorialsPath, videoPath, videoLd, humanDuration, watchUrl, type Video } from '../../../i18n/videos';
+
+export function getStaticPaths() {
+  return videos.map((video) => ({ params: { slug: video.slug }, props: { video } }));
+}
+const { video } = Astro.props as { video: Video };
+const tr = t('lt');
+const site = Astro.site!;
+const topic = topics.find((x) => x.id === video.topic)!;
+const related = videos.filter((v) => v.slug !== video.slug && v.topic === video.topic)
+  .concat(videos.filter((v) => v.slug !== video.slug && v.topic !== video.topic)).slice(0, 3);
+const description = video.lead.length > 155 ? video.lead.slice(0, video.lead.lastIndexOf(' ', 152)) + '…' : video.lead;
+const crumbs = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'DENERO Apskaita', item: new URL('/', site).href },
+    { '@type': 'ListItem', position: 2, name: 'Vaizdo pamokos', item: new URL(tutorialsPath, site).href },
+    { '@type': 'ListItem', position: 3, name: video.title },
+  ],
+};
+const date = new Date(video.date).toLocaleDateString('lt-LT', { year: 'numeric', month: 'long', day: 'numeric' });
+---
+<Base lang="lt" title={video.title} description={description} alternates={{ lt: videoPath(video) }} jsonLd={[videoLd(video, site), crumbs]}>
+  <section class="hero page-hero page-hero--video">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href={routes.home.lt}>{tr('nav.apskaita')}</a> / <a href={tutorialsPath}>Vaizdo pamokos</a> / {topic.title}
+      </nav>
+      <span class="eyebrow">DENERO Apskaita · {topic.title}</span>
+      <h1>{video.title}</h1>
+      <p class="video-meta">Vaizdo pamoka · {humanDuration(video.duration)} min. · {date}</p>
+    </div>
+  </section>
+  <section class="section section--tight">
+    <div class="container video-layout">
+      <div class="video-main">
+        <VideoPlayer video={video} eager />
+      </div>
+      <article class="video-text prose">
+        <p class="video-lead">{video.lead}</p>
+        <h2>Žingsniai</h2>
+        <ol class="video-steps">{video.steps.map((s) => <li>{s}</li>)}</ol>
+        {video.note && <p class="video-note">{video.note}</p>}
+        <p class="video-yt"><a href={watchUrl(video)} target="_blank" rel="noopener noreferrer">Žiūrėti YouTube kanale</a></p>
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="trial-mini">
+        <div><strong>Dar nenaudojate DENERO Apskaitos?</strong> Išbandykite demo įmonę 1 mėnesį nemokamai. Planai nuo 5 € / mėn. + PVM.</div>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href={ap.login_url}>Išbandyti nemokamai</a>
+          <a class="btn btn--outline" href={`${routes.home.lt}#planai`}>Planai ir kainos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head"><h2>Kitos pamokos</h2></div>
+      <div class="vgrid">{related.map((v) => <VideoCard video={v} />)}</div>
+      <p class="mt-lg"><a class="btn btn--outline" href={tutorialsPath}>Visos vaizdo pamokos</a></p>
+    </div>
+  </section>
+</Base>

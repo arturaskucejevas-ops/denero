@@ -11,7 +11,7 @@ interface Props {
   title?: string;          // puslapio pavadinimas (be įmonės vardo)
   description?: string;
   keywords?: string;
-  alternates: Alternates;  // to paties puslapio adresai kita kalba
+  alternates: Partial<Alternates> & { lt: string };  // to paties puslapio adresai kita kalba (en – jei yra vertimas)
   noindex?: boolean;
   jsonLd?: Record<string, unknown>[];
 }
@@ -53,7 +53,7 @@ const ld = [org, ...jsonLd];
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  {import.meta.env.PROD && <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cloud.umami.is; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.web3forms.com https://cloud.umami.is https://gateway.umami.is; manifest-src 'self'; media-src 'none'; worker-src 'none'; frame-src 'none'; child-src 'none'; form-action 'self' https://api.web3forms.com; base-uri 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests" />}
+  {import.meta.env.PROD && <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cloud.umami.is; style-src 'self'; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self' https://api.web3forms.com https://cloud.umami.is https://gateway.umami.is; manifest-src 'self'; media-src 'none'; worker-src 'none'; frame-src https://www.youtube-nocookie.com; child-src https://www.youtube-nocookie.com; form-action 'self' https://api.web3forms.com; base-uri 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests" />}
   <title>{fullTitle}</title>
   <meta name="description" content={desc} />
   {kw && <meta name="keywords" content={kw} />}
@@ -61,7 +61,7 @@ const ld = [org, ...jsonLd];
   <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
   <link rel="canonical" href={canonical} />
   <link rel="alternate" hreflang="lt" href={new URL(alternates.lt, site).href} />
-  <link rel="alternate" hreflang="en" href={new URL(alternates.en, site).href} />
+  {alternates.en && <link rel="alternate" hreflang="en" href={new URL(alternates.en, site).href} />}
   <link rel="alternate" hreflang="x-default" href={new URL(alternates.lt, site).href} />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content={settings.company_name} />

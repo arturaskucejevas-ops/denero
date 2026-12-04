@@ -4,6 +4,8 @@ import Base from '../layouts/Base.astro';
 import OfferingCard from '../components/OfferingCard.astro';
 import Testimonials from '../components/Testimonials.astro';
 import Icon from '../components/Icon.astro';
+import VideoCard from '../components/VideoCard.astro';
+import { featuredVideos, tutorialsPath, videos } from '../i18n/videos';
 import ap from '../data/apskaita.json';
 import settings from '../data/settings.json';
 import { routes, t, alt, detailPath, type Lang } from '../i18n/ui';
@@ -140,7 +142,23 @@ const months = lang === 'lt' ? ['Sau', 'Vas', 'Kov', 'Bal', 'Geg', 'Bir'] : ['Ja
     </div>
   </section>
 
-  <section class="section">
+  {lang === 'lt' && (
+    <section class="section" aria-labelledby="videos-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <span class="eyebrow">Vaizdo pamokos</span>
+            <h2 id="videos-title">Pažiūrėkite, kaip tai veikia</h2>
+            <p>Trumpos, iki minutės trunkančios instrukcijos – kaip DENERO Apskaitoje atlikti kasdienius darbus.</p>
+          </div>
+          <a class="btn btn--outline" href={tutorialsPath}>Visos pamokos ({videos.length})</a>
+        </div>
+        <div class="vgrid vgrid--4">{featuredVideos().map((v) => <VideoCard video={v} />)}</div>
+      </div>
+    </section>
+  )}
+
+  <section class="section section--soft">
     <div class="container">
       <div class="section-head"><h2>{a.steps_title}</h2></div>
       <ol class="steps steps--row">{a.steps.map((s) => <li><strong>{s.title}</strong> {s.text}</li>)}</ol>

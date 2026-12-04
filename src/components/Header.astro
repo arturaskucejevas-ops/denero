@@ -3,7 +3,7 @@ import Logo from './Logo.astro';
 import Icon from './Icon.astro';
 import { routes, t, type Lang, type Alternates } from '../i18n/ui';
 import ap from '../data/apskaita.json';
-interface Props { lang: Lang; alternates: Alternates }
+interface Props { lang: Lang; alternates: Partial<Alternates> & { lt: string } }
 const { lang, alternates } = Astro.props;
 const tr = t(lang);
 const path = Astro.url.pathname;
@@ -29,7 +29,7 @@ const other: Lang = lang === 'lt' ? 'en' : 'lt';
     <div class="header-actions">
       <div class="lang-switch">
         {lang === 'lt' ? <span aria-current="true">LT</span> : <a href={alternates.lt} hreflang="lt" lang="lt" title={tr('lang.switch')}>LT</a>}
-        {lang === 'en' ? <span aria-current="true">EN</span> : <a href={alternates.en} hreflang="en" lang="en" title={tr('lang.switch')}>EN</a>}
+        {lang === 'en' ? <span aria-current="true">EN</span> : <a href={alternates.en ?? routes.home.en} hreflang="en" lang="en" title={tr('lang.switch')}>EN</a>}
       </div>
       <a class="btn btn--primary header-cta" href={ap.login_url} data-umami-event="Prisijungti (meniu)"><Icon name="lock" size={16} /> {tr('nav.login')}</a>
       <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label={tr('nav.menu')}>

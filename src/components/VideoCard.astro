@@ -1,0 +1,16 @@
+---
+import { thumb, videoPath, humanDuration, type Video } from '../i18n/videos';
+interface Props { video: Video }
+const { video } = Astro.props;
+---
+<article class="vcard">
+  <a class="vcard-thumb" href={videoPath(video)} aria-label={video.title}>
+    <img src={thumb(video)} alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+    <span class="vcard-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+    <span class="vcard-dur">{humanDuration(video.duration)}</span>
+  </a>
+  <div class="vcard-body">
+    <h3><a href={videoPath(video)}>{video.title}</a></h3>
+    <p>{video.lead}</p>
+  </div>
+</article>

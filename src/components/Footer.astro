@@ -17,6 +17,7 @@ const year = new Date().getFullYear();
       <div>
         <h2>{tr('footer.nav')}</h2>
         <ul>
+          {lang === 'lt' && <li><a href="/apskaita/pamokos/">Vaizdo pamokos</a></li>}
           <li><a href={routes.services[lang]}>{tr('nav.services')}</a></li>
           <li><a href={routes.solutions[lang]}>{tr('nav.solutions')}</a></li>
           <li><a href={routes.about[lang]}>{tr('nav.about')}</a></li>
