@@ -17,7 +17,9 @@ const year = new Date().getFullYear();
       <div>
         <h2>{tr('footer.nav')}</h2>
         <ul>
+          <li><a href={lang === 'lt' ? '/apskaita/apie/' : '/en/accounting/about/'}>{lang === 'lt' ? 'Apie DENERO Apskaitą' : 'About DENERO Apskaita'}</a></li>
           {lang === 'lt' && <li><a href="/apskaita/pamokos/">Vaizdo pamokos</a></li>}
+          {lang === 'lt' && <li><a href="/apskaita/kaip-pasirinkti-apskaitos-programa/">Kaip pasirinkti apskaitos programą</a></li>}
           <li><a href={routes.services[lang]}>{tr('nav.services')}</a></li>
           <li><a href={routes.solutions[lang]}>{tr('nav.solutions')}</a></li>
           <li><a href={routes.about[lang]}>{tr('nav.about')}</a></li>

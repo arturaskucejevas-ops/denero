@@ -1,9 +1,9 @@
 {
   "login_url": "https://apskaita.denero.eu",
   "lt": {
-    "eyebrow": "DENERO Apskaita",
+    "eyebrow": "Lietuviška apskaitos programa",
     "title": "Apskaitos programa, kuri dirba už jus",
-    "text": "DENERO Apskaita – apskaitos sistema internete įmonėms: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, mokesčių ataskaitos ir el. prekybos integracijos. Planai nuo 5 € per mėnesį, išbandykite 1 mėnesį nemokamai.",
+    "text": "DENERO Apskaita – lietuviška internetinė apskaitos programa įmonėms: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, mokesčių ataskaitos ir el. prekybos integracijos. Planai nuo 5 € per mėnesį, išbandykite 1 mėnesį nemokamai.",
     "login": "Prisijungti",
     "see_plans": "Peržiūrėti planus",
     "trust": [
@@ -11,8 +11,8 @@
       "Duomenys saugomi saugiai",
       "Pagalba lietuvių kalba"
     ],
-    "seo_title": "DENERO Apskaita – apskaitos programa nuo 5 €/mėn.",
-    "seo_description": "Apskaitos programa internete: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, i.VAZ, mokesčių ataskaitos. Nuo 5 € / mėn., 1 mėn. išbandymas nemokamai.",
+    "seo_title": "DENERO Apskaita – lietuviška apskaitos programa",
+    "seo_description": "Lietuviška internetinė apskaitos programa įmonėms: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, i.VAZ. Nuo 5 € / mėn., 1 mėn. nemokamai.",
     "features_title": "Apskaitos moduliai vienoje sistemoje",
     "features_text": "Viskas, ko reikia kasdienei įmonės apskaitai – nuo pirkimų ir pardavimų iki mokesčių ataskaitų ir el. prekybos integracijų.",
     "features": [
@@ -279,6 +279,10 @@
         "a": "Planai kainuoja nuo 5 € per mėnesį be PVM: Startas – 5 € (55 € metams), Verslas – 10 € (110 € metams), Verslas+ – 18 € (198 € metams). Buhalterinės apskaitos įmonėms ir didesnėms įmonėms – individualus pasiūlymas."
       },
       {
+        "q": "Kas sukūrė DENERO Apskaitą?",
+        "a": "DENERO Apskaitą kuria ir vysto lietuviška įmonė DENERO, MB (Vilnius). Tai savarankiška apskaitos programa, o ne buhalterinės apskaitos paslauga."
+      },
+      {
         "q": "Ar galima DENERO Apskaitą išbandyti nemokamai?",
         "a": "Taip. Prisijungimo lange paspauskite „Išbandyti demo įmonę“ – 1 mėnesį nemokamai galite naudotis sistema su pavyzdiniais duomenimis be registracijos. Kai būsite pasiruošę, paspauskite „Registruotis“, užregistruokite savo įmonę ir pasirinkite planą."
       },
@@ -309,6 +313,18 @@
       {
         "q": "Ar yra DENERO Apskaitos vaizdo instrukcijos?",
         "a": "Taip. Svetainėje denero.eu skiltyje „Vaizdo pamokos“ rasite trumpas, iki minutės trunkančias instrukcijas: PVM sąskaitos išrašymas, periodinės sąskaitos iš sutarčių, pirkimai ir apmokėjimai, skolos, prekių nurašymas ir pajamavimas, ilgalaikis turtas ir nusidėvėjimas."
+      },
+      {
+        "q": "Ar DENERO Apskaita tinka smulkiam verslui?",
+        "a": "Taip. Startas planas skirtas mažoms įmonėms ir kainuoja 5 € per mėnesį be PVM, su 3 vartotojais. Augant įmonei planą galima pakeisti į Verslas ar Verslas+."
+      },
+      {
+        "q": "Ar galima pereiti į DENERO Apskaitą iš kitos apskaitos programos?",
+        "a": "Taip. Duomenų perkėlimą iš kitų sistemų aptariame individualiai – susisiekite, įvertinsime jūsų duomenis ir pasiūlysime, kaip juos perkelti."
+      },
+      {
+        "q": "Kokiomis kalbomis veikia DENERO Apskaita?",
+        "a": "Sistemos sąsaja yra lietuvių ir anglų kalbomis."
       }
     ],
     "trial_badge": "1 mėnuo nemokamai",
@@ -330,9 +346,9 @@
     "plans_trial": "Prieš renkantis planą – išbandykite demo įmonę 1 mėnesį nemokamai"
   },
   "en": {
-    "eyebrow": "DENERO Apskaita",
+    "eyebrow": "Lithuanian accounting software",
     "title": "Accounting software that works for you",
-    "text": "DENERO Apskaita is an online accounting system for companies: purchases, sales, inventory, fixed assets, cash desk, tax reports and e-commerce integrations. Plans from €5 per month, try it free for 1 month.",
+    "text": "DENERO Apskaita is Lithuanian online accounting software for companies: purchases, sales, inventory, fixed assets, cash desk, tax reports and e-commerce integrations. Plans from €5 per month, try it free for 1 month.",
     "login": "Log in",
     "see_plans": "View plans",
     "trust": [
@@ -340,8 +356,8 @@
       "Your data is stored securely",
       "Support in Lithuanian and English"
     ],
-    "seo_title": "DENERO Apskaita – accounting software from €5/month",
-    "seo_description": "Online accounting software: purchases, sales, inventory, fixed assets, cash desk, i.VAZ, tax reports. From €5 / month, 1-month free trial.",
+    "seo_title": "DENERO Apskaita – Lithuanian accounting software",
+    "seo_description": "Lithuanian online accounting software for companies: purchases, sales, inventory, fixed assets, cash desk, i.VAZ. From €5 / month, 1 month free.",
     "features_title": "Accounting modules in one system",
     "features_text": "Everything you need for everyday company accounting – from purchases and sales to tax reports and e-commerce integrations.",
     "features": [
@@ -608,6 +624,10 @@
         "a": "Plans start at €5 per month excluding VAT: Start – €5 (€55 per year), Business – €10 (€110 per year), Business+ – €18 (€198 per year). Accounting firms and larger companies get a custom offer."
       },
       {
+        "q": "Who develops DENERO Apskaita?",
+        "a": "DENERO Apskaita is developed by the Lithuanian company DENERO, MB (Vilnius). It is standalone accounting software, not an accounting service."
+      },
+      {
         "q": "Can I try DENERO Apskaita for free?",
         "a": "Yes. On the login page click “Try demo company” – you can use the system with sample data free for 1 month without signing up. When you are ready, click “Sign up”, register your company and choose a plan."
       },
@@ -634,6 +654,18 @@
       {
         "q": "How do I log in?",
         "a": "The system runs in your browser at apskaita.denero.eu – nothing to install."
+      },
+      {
+        "q": "Is DENERO Apskaita suitable for small businesses?",
+        "a": "Yes. The Start plan is built for small companies and costs €5 per month excl. VAT, with 3 users. As the company grows, you can switch to Business or Business+."
+      },
+      {
+        "q": "Can I switch to DENERO Apskaita from another accounting system?",
+        "a": "Yes. Data migration from other systems is discussed individually – contact us and we will assess your data and propose how to migrate it."
+      },
+      {
+        "q": "Which languages does DENERO Apskaita support?",
+        "a": "The user interface is available in Lithuanian and English."
       }
     ],
     "trial_badge": "1 month free",

@@ -1,5 +1,6 @@
 import settings from '../data/settings.json';
 import ap from '../data/apskaita.json';
+import fs from '../data/factsheet.json';
 import { videos, videoPath, watchUrl, humanDuration } from './videos';
 import testimonials from '../data/testimonials.json';
 import { routes, detailPath, type Lang } from './ui';
@@ -52,10 +53,13 @@ function apskaitaBlock(lang: Lang, site: URL) {
 
 export async function buildLlmsTxt(site: URL) {
   const out: string[] = [];
-  out.push(`# ${settings.short_name}`, "");
+  out.push("# DENERO Apskaita – lietuviška apskaitos programa (DENERO, MB)", "");
   out.push(`> ${settings.seo.lt.default_description}`, '');
   out.push(`> ${settings.seo.en.default_description}`, '');
   out.push(`DENERO Apskaita: ${ap.en.text} Login: ${ap.login_url}. Plans and pricing: ${abs('/#planai', site)}.`, '', 'Based in Lithuania, serving clients in Lithuanian and English.', '');
+  out.push('## DENERO Apskaita – produkto faktai / product facts', '');
+  for (const [k, v] of fs.lt.facts) out.push(`- ${k}: ${v}`);
+  out.push(`- Moduliai: ${fs.lt.modules.join('; ')}`, `- Integracijos: ${fs.lt.integrations.join(', ')}`, `- Produkto puslapis: ${abs(fs.lt.path, site)} · EN: ${abs(fs.en.path, site)}`, `- Gidas: ${abs('/apskaita/kaip-pasirinkti-apskaitos-programa/', site)}`, '', fs.lt.long, '', fs.en.long, '');
   out.push('## DENERO Apskaita', '',
     `- LT: ${ap.lt.text} ${abs('/', site)}`,
     `- EN: ${ap.en.text} ${abs('/en/', site)}`,

@@ -28,7 +28,9 @@ const appLd = {
   featureList: a.features.map((f: any) => f.title).join(', '),
   keywords: settings.seo[lang].keywords,
   screenshot: new URL('/og-image.png', site).href,
-  publisher: { '@type': 'Organization', name: settings.company_name, url: site.href },
+  publisher: { '@type': 'Organization', '@id': new URL('/#organization', site).href, name: settings.company_name, url: site.href },
+  author: { '@id': new URL('/#organization', site).href },
+  isAccessibleForFree: false,
   offers: {
     '@type': 'AggregateOffer', priceCurrency: 'EUR', offerCount: paid.length,
     lowPrice: Math.min(...paid.map((p: any) => p.price_m)), highPrice: Math.max(...paid.map((p: any) => p.price_m)),

@@ -1,0 +1,64 @@
+---
+import Base from '../../layouts/Base.astro';
+import ap from '../../data/apskaita.json';
+import settings from '../../data/settings.json';
+import { routes, t } from '../../i18n/ui';
+const tr = t('lt');
+const site = Astro.site!;
+const path = '/apskaita/kaip-pasirinkti-apskaitos-programa/';
+const title = 'Kaip pasirinkti apskaitos programą įmonei: 10 kriterijų';
+const description = 'Kaip išsirinkti apskaitos programą įmonei: kaina, moduliai, i.VAZ, e. prekybos integracijos, vartotojai, debesų sprendimas ir perėjimas iš kitos sistemos.';
+const criteria = [
+  { h: 'Internetinė ar diegiama programa', p: 'Internetinė (debesų) apskaitos programa veikia naršyklėje – nereikia diegti, atnaujinimai vyksta automatiškai, o dirbti galima iš bet kur. Diegiama programa reikalauja savo serverio ar kompiuterio priežiūros.', d: 'Internetinė – veikia naršyklėje, diegti nereikia.' },
+  { h: 'Pritaikymas Lietuvos apskaitai', p: 'Programa turi atitikti Lietuvos reikalavimus: PVM sąskaitos faktūros, mokesčių ataskaitos, i.VAZ važtaraščiai, ilgalaikio turto nusidėvėjimas pagal VAS ir PMĮ.', d: 'Lietuviška programa: PVM, mokesčių ataskaitos, i.VAZ (Verslo planuose), nusidėvėjimas abiem knygoms.' },
+  { h: 'Reikalingi moduliai', p: 'Įvertinkite, ko jums reikia šiandien ir prireiks po metų: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, sutartys, darbo užmokestis, gamyba.', d: 'Pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, avanso apyskaitos; papildomai – sutartys, personalas ir DU, gamyba.' },
+  { h: 'Kaina ir kas į ją įeina', p: 'Palyginkite ne tik mėnesio kainą, bet ir kiek vartotojų įskaičiuota, kiek kainuoja papildomi vartotojai bei moduliai ir ar mokant už metus kaina mažesnė.', d: 'Nuo 5 € / mėn. + PVM; 3, 5 arba 10 vartotojų pagal planą; mokant už metus – apie 8 % pigiau.' },
+  { h: 'Vartotojų skaičius ir teisės', p: 'Jei sistema naudosis buhalteris, vadovas ir kolegos, svarbu, kiek vartotojų įeina į planą ir ar galima riboti jų teises.', d: 'Startas – 3, Verslas – 5, Verslas+ – 10 vartotojų; papildomus galima pridėti.' },
+  { h: 'El. prekybos ir mokėjimų integracijos', p: 'Jei parduodate internetu, patikrinkite, ar programa jungiasi su jūsų el. parduotuve ir mokėjimų sistemomis – tai sutaupo daug rankinio darbo.', d: 'WooCommerce, Shopify, PrestaShop, Paysera, Montonio ir integracijų API.' },
+  { h: 'Darbo greitis kasdien', p: 'Kiek laiko užtrunka išrašyti sąskaitą, suvesti pirkimą ar pamatyti skolas? Paprašykite demonstracijos arba išbandykite patys.', d: 'Pvz., PVM sąskaita faktūra su PDF – per ~25 sekundes (žr. vaizdo pamoką).' },
+  { h: 'Ataskaitos ir skolų kontrolė', p: 'Gera programa iškart parodo gautinas ir mokėtinas sumas, vėluojančius mokėjimus ir leidžia greitai suformuoti skolų suderinimo aktus.', d: 'Gautinos sumos pagal vėlavimo laikotarpius, skolų suderinimo aktas PDF vienu paspaudimu.' },
+  { h: 'Perėjimas iš kitos programos', p: 'Jei jau naudojate apskaitos programą, pasiteiraukite, kaip bus perkelti duomenys ir kiek tai užtruks.', d: 'Duomenų perkėlimas aptariamas individualiai.' },
+  { h: 'Galimybė išbandyti', p: 'Prieš apsisprendžiant verta pačiam išbandyti programą su pavyzdiniais duomenimis.', d: 'Demo įmonė – 1 mėnesį nemokamai, be registracijos.' },
+];
+const articleLd = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: title, description, inLanguage: 'lt',
+  datePublished: '2026-12-06', dateModified: '2026-12-06', mainEntityOfPage: new URL(path, site).href,
+  author: { '@type': 'Organization', name: settings.company_name, url: site.href },
+  publisher: { '@type': 'Organization', '@id': new URL('/#organization', site).href, name: settings.company_name, logo: { '@type': 'ImageObject', url: new URL('/brand/denero-logo-email.png', site).href } },
+  image: new URL('/og-image.png', site).href,
+};
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: criteria.slice(0, 6).map((c) => ({ '@type': 'Question', name: `${c.h}: į ką atkreipti dėmesį renkantis apskaitos programą?`, acceptedAnswer: { '@type': 'Answer', text: c.p } })) };
+---
+<Base lang="lt" title={title} description={description} alternates={{ lt: path }} jsonLd={[articleLd, faqLd]}>
+  <section class="hero page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={routes.home.lt}>{tr('nav.apskaita')}</a> / Kaip pasirinkti apskaitos programą</nav>
+      <span class="eyebrow">Gidas</span>
+      <h1>{title}</h1>
+      <p>Apskaitos programa – vienas svarbiausių įmonės įrankių. Šie 10 kriterijų padės palyginti sistemas ir išsirinkti tą, kuri tiks jūsų įmonei ne tik šiandien, bet ir augant.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container article">
+      <ol class="criteria">
+        {criteria.map((c) => (
+          <li>
+            <h2>{c.h}</h2>
+            <p>{c.p}</p>
+            <p class="criteria-denero"><strong>DENERO Apskaitoje:</strong> {c.d}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="article-sum">
+        <h2>Trumpai</h2>
+        <p>Rinkdamiesi apskaitos programą, įvertinkite, ar ji pritaikyta Lietuvos apskaitai, ar turi jums reikalingus modulius ir integracijas, kiek realiai kainuos su visais vartotojais ir priedais bei ar galite ją išbandyti prieš apsispręsdami. Geriausia – palyginti kelias sistemas ir pačiam pabandyti kasdienius darbus.</p>
+        <p><strong>DENERO Apskaita</strong> – lietuviška internetinė apskaitos programa nuo 5 € / mėn. Demo įmonę galite išbandyti 1 mėnesį nemokamai.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href={ap.login_url}>Išbandyti nemokamai</a>
+          <a class="btn btn--outline" href="/#planai">Planai ir kainos</a>
+          <a class="btn btn--outline" href="/apskaita/apie/">Apie DENERO Apskaitą</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
