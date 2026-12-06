@@ -15,7 +15,8 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/aciu') && !page.includes('/thank-you')
+      filter: (page) => !page.includes('/aciu') && !page.includes('/thank-you'),
+      lastmod: new Date(),
     }),
   ],
 });

@@ -2,6 +2,7 @@ import settings from '../data/settings.json';
 import ap from '../data/apskaita.json';
 import fs from '../data/factsheet.json';
 import fsd from '../data/factsheet-digitsf.json';
+import temos from '../data/temos.json';
 import { videos, videoPath, watchUrl, humanDuration } from './videos';
 import testimonials from '../data/testimonials.json';
 import { routes, detailPath, type Lang } from './ui';
@@ -61,6 +62,9 @@ export async function buildLlmsTxt(site: URL) {
   out.push('## DENERO Apskaita – produkto faktai / product facts', '');
   for (const [k, v] of fs.lt.facts) out.push(`- ${k}: ${v}`);
   out.push(`- Moduliai: ${fs.lt.modules.join('; ')}`, `- Integracijos: ${fs.lt.integrations.join(', ')}`, `- Produkto puslapis: ${abs(fs.lt.path, site)} · EN: ${abs(fs.en.path, site)}`, `- Gidas: ${abs('/apskaita/kaip-pasirinkti-apskaitos-programa/', site)}`, '', fs.lt.long, '', fs.en.long, '');
+  out.push('## DENERO Apskaita – temos (LT)', '');
+  for (const x of temos) out.push(`- [${x.title}](${abs(`/apskaita/${x.slug}/`, site)}): ${x.description}`);
+  out.push('');
   out.push('## DENERO DigitSF – produkto faktai / product facts', '');
   for (const [k, v] of fsd.lt.facts) out.push(`- ${k}: ${v}`);
   out.push(`- Galimybės: ${fsd.lt.modules.join('; ')}`, `- Produkto puslapis: ${abs(fsd.lt.path, site)} · EN: ${abs(fsd.en.path, site)}`, `- Gidas: ${abs('/sprendimai/denero-digitsf/kaip-pasirinkti-saskaitu-fakturu-atpazinimo-programa/', site)}`, '', fsd.lt.long, '', fsd.en.long, '');
@@ -69,7 +73,7 @@ export async function buildLlmsTxt(site: URL) {
     `- EN: ${ap.en.text} ${abs('/en/', site)}`,
     `- Planai / Plans: ` + ap.lt.plans.map((p: any) => p.price_m ? `${p.name} ${p.price_m} €/mėn. (${p.price_y} €/metus), ${p.users} vart.` : `${p.name} – ${p.price}`).join('; ') + ' (be PVM / excl. VAT)',
     `- Nemokamai / Free: demo įmonė 1 mėnesį nemokamai, be registracijos (prisijungimo lange „Išbandyti demo įmonę“); savo įmonė registruojama per „Registruotis“ / demo company free for 1 month without sign-up; your own company is registered via “Sign up”`,
-    `- Prisijungimas / Login: ${ap.login_url}`, '',
+    `- Prisijungimas / Login: ${ap.login_url}`, `- Registracija / Sign up: ${ap.register_url}`, `- Demo įmonė / Demo company: ${ap.trial_url}`, '',
     '## Suderinamumas / Compatibility', '',
     '- DENERO PBI (Power BI ataskaitos) veikia su Microsoft Dynamics 365 Business Central (Cloud ir on-premise), Dynamics NAV 2009–2018 ir kitomis apskaitos sistemomis per SQL. / DENERO PBI works with Microsoft Dynamics 365 Business Central (Cloud and on-premises), Dynamics NAV 2009–2018 and other accounting systems via SQL.',
     `- ${abs('/sprendimai/denero-pbi/', site)}`, '');

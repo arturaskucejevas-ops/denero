@@ -16,6 +16,6 @@ const aiBots = [
 export const GET: APIRoute = ({ site }) => {
   const disallow = 'Disallow: /aciu/\nDisallow: /en/thank-you/\n';
   const blocks = ['User-agent: *', ...aiBots.map((b) => `User-agent: ${b}`)].join('\n');
-  const body = `${blocks}\nAllow: /\n${disallow}\nSitemap: ${new URL('sitemap-index.xml', site).href}\n`;
+  const body = `${blocks}\nAllow: /\n${disallow}\nSitemap: ${new URL('sitemap.xml', site).href}\n`;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

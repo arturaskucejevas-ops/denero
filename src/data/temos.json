@@ -1,0 +1,386 @@
+[
+  {
+    "slug": "buhalterine-apskaita-internete",
+    "nav": "Buhalterinė apskaita internete",
+    "title": "Buhalterinė apskaita internete: kaip veikia internetinė apskaitos programa",
+    "description": "Buhalterinė apskaita internete: apskaitos programa naršyklėje be diegimo, su automatiniais atnaujinimais. Kaip tai veikia DENERO Apskaitoje.",
+    "lead": "Vis daugiau Lietuvos įmonių ir buhalterių apskaitą veda internete – programa veikia naršyklėje, o duomenys saugomi serveryje, ne darbuotojo kompiuteryje. Paaiškiname, kuo tai patogu ir į ką atkreipti dėmesį.",
+    "sections": [
+      {
+        "h": "Kas yra buhalterinė apskaita internete",
+        "p": [
+          "Internetinė (debesų) apskaitos programa veikia naršyklėje: prisijungiate prie sistemos adresu internete ir dirbate taip pat, kaip su įprasta programa. Nieko diegti nereikia, o naujos versijos ir teisės aktų pakeitimai atsiranda automatiškai.",
+          "Duomenys saugomi serveryje, todėl buhalteris, vadovas ar kolega mato tą pačią, visada naujausią informaciją – nereikia siuntinėti failų ar kopijų."
+        ]
+      },
+      {
+        "h": "Kuo tai patogu įmonei",
+        "p": [
+          "Dirbti galima iš biuro, namų ar kelionėje. Nereikia rūpintis serveriu, atsarginėmis kopijomis ir programos atnaujinimais. Mokate mėnesinį mokestį pagal pasirinktą planą, o ne už licenciją ir diegimą.",
+          "Kelių vartotojų darbas tampa paprastas: kiekvienas jungiasi savo prisijungimu, o apskaitos įmonė vienoje paskyroje gali tvarkyti kelių klientų apskaitą."
+        ]
+      },
+      {
+        "h": "Į ką atkreipti dėmesį renkantis",
+        "p": [
+          "Įsitikinkite, kad programa pritaikyta Lietuvos apskaitai (PVM deklaracijos, i.SAF, i.VAZ), kad joje yra jums reikalingi moduliai ir kad žinote, kur saugomi duomenys. Prieš apsisprendžiant verta programą išbandyti pačiam."
+        ]
+      }
+    ],
+    "denero": [
+      "Veikia naršyklėje adresu apskaita.denero.eu – nieko diegti nereikia",
+      "Didžioji knyga, sąskaitų planas, periodai ir metų uždarymas",
+      "Pardavimai, pirkimai, kreditinės sąskaitos, kasa, banko išrašai",
+      "Kelios įmonės vienoje paskyroje",
+      "Sąsaja lietuvių ir anglų kalbomis",
+      "Duomenys saugomi Lietuvos serveriuose"
+    ],
+    "faq": [
+      {
+        "q": "Ar internetinei apskaitos programai reikia diegimo?",
+        "a": "Ne. DENERO Apskaita veikia naršyklėje – užtenka prisijungti adresu apskaita.denero.eu."
+      },
+      {
+        "q": "Kur saugomi duomenys, kai apskaita vedama internete?",
+        "a": "DENERO Apskaitos duomenys saugomi Lietuvos serveriuose."
+      },
+      {
+        "q": "Ar galima išbandyti prieš perkant?",
+        "a": "Taip. Demo įmonę galima išbandyti 1 mėnesį nemokamai, registruotis nereikia."
+      }
+    ],
+    "links": [
+      [
+        "Kaip pasirinkti apskaitos programą",
+        "/apskaita/kaip-pasirinkti-apskaitos-programa/"
+      ],
+      [
+        "Vaizdo pamokos",
+        "/apskaita/pamokos/"
+      ]
+    ],
+    "seo_title": "Buhalterinė apskaita internete – DENERO Apskaita"
+  },
+  {
+    "slug": "isaf-ir-pvm-deklaracijos",
+    "nav": "i.SAF ir PVM deklaracijos",
+    "title": "i.SAF ir PVM deklaracijos (FR0600, FR0564) apskaitos programoje",
+    "description": "i.SAF, PVM deklaracija FR0600 ir FR0564 ataskaita – kas tai, kas jas teikia ir kaip jos parengiamos apskaitos programoje DENERO Apskaita.",
+    "lead": "PVM mokėtojams kas mėnesį tenka teikti VMI kelis su PVM susijusius duomenų rinkinius. Apskaitos programa juos turėtų parengti iš jau suvestų sąskaitų – be perrašinėjimo.",
+    "sections": [
+      {
+        "h": "Kas yra i.SAF",
+        "p": [
+          "i.SAF – VMI posistemė, į kurią PVM mokėtojai teikia išrašytų ir gautų PVM sąskaitų faktūrų registrų duomenis. Duomenys teikiami už kiekvieną mėnesį, paprastai iki kito mėnesio 20 dienos.",
+          "Kai sąskaitos suvedamos į apskaitos programą, i.SAF failas parengiamas iš jų automatiškai – lieka tik patikrinti ir pateikti."
+        ]
+      },
+      {
+        "h": "PVM deklaracija FR0600",
+        "p": [
+          "FR0600 – PVM deklaracija, kurioje nurodomos per mokestinį laikotarpį apskaičiuoto ir atskaitomo PVM sumos. Ją teikia visi PVM mokėtojai; mėnesinė deklaracija paprastai teikiama iki kito mėnesio 25 dienos.",
+          "Apskaitos programa deklaracijos laukus užpildo pagal sąskaitose nurodytus PVM klasifikatorius, todėl svarbu juos teisingai priskirti jau suvedant dokumentus."
+        ]
+      },
+      {
+        "h": "FR0564 ataskaita",
+        "p": [
+          "FR0564 – prekių tiekimo ir paslaugų teikimo kitų ES valstybių narių PVM mokėtojams ataskaita. Ją teikia įmonės, parduodančios prekes ar paslaugas PVM mokėtojams kitose ES šalyse. Prieš tai verta patikrinti pirkėjo PVM kodą VIES sistemoje."
+        ]
+      }
+    ],
+    "denero": [
+      "PVM deklaracijos FR0600 ir FR0564",
+      "i.SAF duomenų rengimas",
+      "PVM sąskaitų faktūrų išrašymas ir pirkimų registravimas",
+      "Kreditinės sąskaitos",
+      "Intrastat ir VIES"
+    ],
+    "faq": [
+      {
+        "q": "Ar DENERO Apskaita parengia i.SAF?",
+        "a": "Taip. DENERO Apskaitoje yra i.SAF bei PVM deklaracijų FR0600 ir FR0564 rengimas."
+      },
+      {
+        "q": "Iki kada teikiamas i.SAF?",
+        "a": "i.SAF duomenys teikiami už kiekvieną mėnesį, paprastai iki kito mėnesio 20 dienos. Tikslius terminus visada verta pasitikrinti VMI svetainėje."
+      },
+      {
+        "q": "Kas turi teikti FR0564?",
+        "a": "Įmonės, tiekiančios prekes ar teikiančios paslaugas kitų ES valstybių narių PVM mokėtojams."
+      }
+    ],
+    "links": [
+      [
+        "PVM sąskaitos išrašymas (vaizdo pamoka)",
+        "/apskaita/pamokos/pvm-saskaitos-israsymas/"
+      ],
+      [
+        "Intrastat, VIES ir GPAIS",
+        "/apskaita/intrastat-vies-gpais/"
+      ]
+    ],
+    "seo_title": "i.SAF ir PVM deklaracijos FR0600, FR0564"
+  },
+  {
+    "slug": "ivaz-ir-sabis-e-saskaitos",
+    "nav": "i.VAZ ir SABIS e. sąskaitos",
+    "title": "i.VAZ važtaraščiai ir SABIS e. sąskaitos apskaitos programoje",
+    "description": "i.VAZ važtaraščių duomenys ir e. sąskaitos viešajam sektoriui per SABIS – kas tai ir kaip juos tvarkyti apskaitos programoje DENERO Apskaita.",
+    "lead": "Dalis apskaitos dokumentų turi būti pateikiami valstybės sistemoms: važtaraščių duomenys – VMI i.VAZ posistemei, o sąskaitos viešojo sektoriaus pirkėjams – elektroniniu būdu. Apskaitos programa padeda tai padaryti iš jau esamų duomenų.",
+    "sections": [
+      {
+        "h": "Kas yra i.VAZ",
+        "p": [
+          "i.VAZ – VMI posistemė, į kurią teikiami prekių vežimo dokumentų (važtaraščių) duomenys. Įmonė, vežanti prekes, šiuos duomenis turi pateikti VMI.",
+          "Kai važtaraštis parengiamas apskaitos programoje iš pardavimo ar prekių judėjimo dokumento, duomenų nereikia suvesti antrą kartą."
+        ]
+      },
+      {
+        "h": "SABIS e. sąskaitos",
+        "p": [
+          "Sąskaitos viešojo sektoriaus pirkėjams (biudžetinėms įstaigoms, savivaldybėms ir kt.) teikiamos elektroniniu būdu per valstybės informacinę sistemą SABIS. Apskaitos programa, kuri moka parengti e. sąskaitą, sutaupo laiko ir sumažina klaidų."
+        ]
+      }
+    ],
+    "denero": [
+      "i.VAZ važtaraščiai",
+      "SABIS e. sąskaitos",
+      "Pardavimai ir PVM sąskaitos faktūros",
+      "Spaudiniai PDF ir Word formatu"
+    ],
+    "faq": [
+      {
+        "q": "Ar DENERO Apskaitoje yra i.VAZ?",
+        "a": "Taip, DENERO Apskaitoje galima rengti i.VAZ važtaraščių duomenis."
+      },
+      {
+        "q": "Ar galima išrašyti e. sąskaitą viešojo sektoriaus pirkėjui?",
+        "a": "Taip, DENERO Apskaita palaiko SABIS e. sąskaitas."
+      }
+    ],
+    "links": [
+      [
+        "i.SAF ir PVM deklaracijos",
+        "/apskaita/isaf-ir-pvm-deklaracijos/"
+      ],
+      [
+        "Prekių pajamavimas (vaizdo pamoka)",
+        "/apskaita/pamokos/prekiu-pajamavimas/"
+      ]
+    ],
+    "seo_title": "i.VAZ važtaraščiai ir SABIS e. sąskaitos"
+  },
+  {
+    "slug": "darbo-uzmokestis",
+    "nav": "Darbo užmokestis",
+    "title": "Darbo užmokesčio apskaita ir personalas apskaitos programoje",
+    "description": "Darbo užmokesčio (DU) skaičiavimas ir personalo apskaita vienoje sistemoje su buhaltere – kaip tai veikia apskaitos programoje DENERO Apskaita.",
+    "lead": "Darbo užmokestis – viena jautriausių apskaitos sričių: skaičiavimai turi būti tikslūs, o duomenys – saugūs. Kai DU ir personalas tvarkomi toje pačioje sistemoje kaip ir buhalterija, nereikia perkelti duomenų tarp programų.",
+    "sections": [
+      {
+        "h": "Ką apima darbo užmokesčio apskaita",
+        "p": [
+          "Darbuotojų duomenys ir darbo sutartys, darbo laiko apskaita, darbo užmokesčio, atostoginių ir kitų išmokų skaičiavimas, mokesčių ir įmokų apskaičiavimas bei jų registravimas didžiojoje knygoje.",
+          "Svarbu, kad DU duomenys būtų saugomi patikimai ir prieinami tik tiems, kam jie skirti."
+        ]
+      },
+      {
+        "h": "Kodėl verta DU tvarkyti apskaitos programoje",
+        "p": [
+          "Kai darbo užmokestis skaičiuojamas toje pačioje sistemoje, DU sąnaudos ir įsipareigojimai iškart patenka į buhalteriją, nereikia importuoti failų iš atskiros programos ir lengviau suderinti duomenis."
+        ]
+      }
+    ],
+    "denero": [
+      "Darbo užmokestis ir personalas (papildomas modulis)",
+      "Didžioji knyga ir sąskaitų planas",
+      "Duomenys saugomi Lietuvos serveriuose",
+      "Planuose įskaičiuoti keli vartotojai"
+    ],
+    "faq": [
+      {
+        "q": "Ar DENERO Apskaitoje galima skaičiuoti darbo užmokestį?",
+        "a": "Taip. Darbo užmokestis ir personalas – DENERO Apskaitos modulis, kurį galima pridėti prie plano."
+      },
+      {
+        "q": "Ar darbo užmokestis patenka į buhalteriją automatiškai?",
+        "a": "Darbo užmokestis ir personalas tvarkomi toje pačioje DENERO Apskaitos sistemoje kaip ir didžioji knyga, todėl duomenų nereikia perkelti iš atskiros programos."
+      }
+    ],
+    "links": [
+      [
+        "Planai ir kainos",
+        "/#planai"
+      ],
+      [
+        "Buhalterinė apskaita internete",
+        "/apskaita/buhalterine-apskaita-internete/"
+      ]
+    ],
+    "seo_title": "Darbo užmokesčio apskaita – DENERO Apskaita"
+  },
+  {
+    "slug": "ilgalaikis-turtas-ir-atsargos",
+    "nav": "Ilgalaikis turtas ir atsargos",
+    "title": "Ilgalaikio turto ir atsargų apskaita apskaitos programoje",
+    "description": "Ilgalaikio turto nusidėvėjimas pagal VAS ir PMĮ, atsargų pajamavimas, nurašymas ir savikaina (FIFO / LIFO) – kaip tai daroma apskaitos programoje DENERO Apskaita.",
+    "lead": "Ilgalaikis turtas ir atsargos – sritys, kuriose daug pasikartojančių skaičiavimų: nusidėvėjimas, savikaina, likučiai. Apskaitos programa turėtų juos atlikti automatiškai.",
+    "sections": [
+      {
+        "h": "Ilgalaikio turto apskaita",
+        "p": [
+          "Ilgalaikis turtas užregistruojamas iš pirkimo sąskaitos, o nusidėvėjimas skaičiuojamas kas mėnesį. Lietuvoje dažnai reikia dviejų knygų: finansinės apskaitos (VAS) ir mokesčių (PMĮ), nes nusidėvėjimo normatyvai gali skirtis.",
+          "Gera programa nusidėvėjimą paskaičiuoja ir užregistruoja automatiškai abiem knygoms."
+        ]
+      },
+      {
+        "h": "Atsargų apskaita",
+        "p": [
+          "Atsargos pajamuojamos iš pirkimo dokumentų, nurašomos parduodant ar sunaudojant, o savikaina skaičiuojama pasirinktu metodu, pavyzdžiui, FIFO arba LIFO. Programa turi rodyti likučius ir judėjimą bet kuriai datai."
+        ]
+      }
+    ],
+    "denero": [
+      "Ilgalaikis turtas iš pirkimo sąskaitos",
+      "Nusidėvėjimas abiem knygoms (VAS ir PMĮ)",
+      "Atsargų pajamavimas ir nurašymas",
+      "Savikaina FIFO / LIFO",
+      "Gamyba"
+    ],
+    "faq": [
+      {
+        "q": "Ar DENERO Apskaita skaičiuoja nusidėvėjimą pagal VAS ir PMĮ?",
+        "a": "Taip, nusidėvėjimas skaičiuojamas abiem knygoms."
+      },
+      {
+        "q": "Kokie atsargų savikainos metodai palaikomi?",
+        "a": "DENERO Apskaitoje savikaina skaičiuojama FIFO arba LIFO metodu."
+      }
+    ],
+    "links": [
+      [
+        "Ilgalaikis turtas iš pirkimo sąskaitos (vaizdo pamoka)",
+        "/apskaita/pamokos/ilgalaikis-turtas-is-pirkimo-saskaitos/"
+      ],
+      [
+        "Nusidėvėjimo skaičiavimas (vaizdo pamoka)",
+        "/apskaita/pamokos/nusidevejimo-skaiciavimas/"
+      ],
+      [
+        "Prekių nurašymas (vaizdo pamoka)",
+        "/apskaita/pamokos/prekiu-nurasymas/"
+      ]
+    ],
+    "seo_title": "Ilgalaikio turto ir atsargų apskaita"
+  },
+  {
+    "slug": "intrastat-vies-gpais",
+    "nav": "Intrastat, VIES ir GPAIS",
+    "title": "Intrastat, VIES ir GPAIS pakuočių apskaita apskaitos programoje",
+    "description": "Intrastat ataskaitos, VIES PVM kodų patikra ir GPAIS pakuočių apskaita – kas tai ir kaip jas tvarkyti apskaitos programoje DENERO Apskaita.",
+    "lead": "Prekiaujant su kitomis ES šalimis ir tiekiant supakuotas prekes rinkai, atsiranda papildomų prievolių. Kai reikalingi duomenys jau yra apskaitos programoje, ataskaitas parengti daug lengviau.",
+    "sections": [
+      {
+        "h": "Intrastat",
+        "p": [
+          "Intrastat – prekybos prekėmis tarp ES valstybių narių statistinė ataskaita. Ją teikia įmonės, kurių prekių įvežimas ar išvežimas į kitas ES šalis viršija nustatytas ribas. Ataskaitai reikia prekių kodų, kiekių, verčių ir šalių duomenų – jie jau yra pirkimo ir pardavimo dokumentuose."
+        ]
+      },
+      {
+        "h": "VIES",
+        "p": [
+          "VIES – ES PVM mokėtojų kodų patikros sistema. Prieš taikant 0 % PVM tarifą prekėms ar paslaugoms kitos ES šalies PVM mokėtojui verta įsitikinti, kad pirkėjo PVM kodas galiojantis. Šie sandoriai vėliau nurodomi FR0564 ataskaitoje."
+        ]
+      },
+      {
+        "h": "GPAIS pakuočių apskaita",
+        "p": [
+          "GPAIS – gaminių, pakuočių ir atliekų apskaitos informacinė sistema. Įmonės, tiekiančios rinkai supakuotas prekes, turi apskaityti pakuotes ir teikti duomenis. Kai pakuočių duomenys susieti su prekėmis apskaitos programoje, kiekiai apskaičiuojami iš pardavimų."
+        ]
+      }
+    ],
+    "denero": [
+      "Intrastat",
+      "VIES",
+      "GPAIS pakuočių apskaita",
+      "PVM deklaracijos FR0600 ir FR0564",
+      "Duomenų importas ir eksportas"
+    ],
+    "faq": [
+      {
+        "q": "Ar DENERO Apskaitoje galima parengti Intrastat?",
+        "a": "Taip, DENERO Apskaitoje yra Intrastat ir VIES funkcijos."
+      },
+      {
+        "q": "Ar DENERO Apskaita tvarko GPAIS pakuočių apskaitą?",
+        "a": "Taip, DENERO Apskaitoje yra GPAIS pakuočių apskaita."
+      }
+    ],
+    "links": [
+      [
+        "i.SAF ir PVM deklaracijos",
+        "/apskaita/isaf-ir-pvm-deklaracijos/"
+      ],
+      [
+        "Ilgalaikis turtas ir atsargos",
+        "/apskaita/ilgalaikis-turtas-ir-atsargos/"
+      ]
+    ],
+    "seo_title": "Intrastat, VIES ir GPAIS pakuočių apskaita"
+  },
+  {
+    "slug": "apskaitos-biurams",
+    "nav": "Apskaitos biurams",
+    "title": "Apskaitos programa buhalterinės apskaitos biurams: kelios įmonės vienoje paskyroje",
+    "description": "Apskaitos programa buhalterinės apskaitos įmonėms: kelių klientų apskaita vienoje paskyroje, duomenų importas, perkėlimas ir individualus planas – DENERO Apskaita.",
+    "lead": "Buhalterinės apskaitos įmonė kasdien dirba su daugeliu klientų. Jai reikia programos, kurioje visos klientų įmonės yra vienoje vietoje ir kurioje galima greitai perkelti naujo kliento duomenis.",
+    "sections": [
+      {
+        "h": "Kelios įmonės vienoje paskyroje",
+        "p": [
+          "Vienu prisijungimu galima tvarkyti kelių klientų įmonių apskaitą – nereikia atskirų paskyrų kiekvienai įmonei."
+        ]
+      },
+      {
+        "h": "Naujo kliento perkėlimas",
+        "p": [
+          "Kai klientas ateina iš kitos programos, svarbu greitai perkelti jo duomenis. DENERO Apskaitoje yra duomenų importas, o perkėlimą iš bet kurios kitos apskaitos sistemos padedame įgyvendinti."
+        ]
+      },
+      {
+        "h": "Kaina apskaitos įmonėms",
+        "p": [
+          "Apskaitos biurams siūlome individualų planą – kaina priklauso nuo įmonių ir vartotojų skaičiaus. Susisiekite ir pateiksime pasiūlymą."
+        ]
+      }
+    ],
+    "denero": [
+      "Kelios įmonės vienoje paskyroje",
+      "Duomenų importas ir eksportas, API integracijoms",
+      "Perkėlimas iš bet kurios kitos apskaitos sistemos – padedame įgyvendinti",
+      "Individualus planas apskaitos įmonėms"
+    ],
+    "faq": [
+      {
+        "q": "Ar galima vienoje paskyroje tvarkyti kelias įmones?",
+        "a": "Taip, DENERO Apskaitoje kelios įmonės tvarkomos vienoje paskyroje."
+      },
+      {
+        "q": "Kiek kainuoja DENERO Apskaita apskaitos biurui?",
+        "a": "Apskaitos įmonėms siūlome individualų planą – kaina priklauso nuo įmonių ir vartotojų skaičiaus. Susisiekite ir pateiksime pasiūlymą."
+      }
+    ],
+    "links": [
+      [
+        "Planai ir kainos",
+        "/#planai"
+      ],
+      [
+        "Susisiekti",
+        "/kontaktai/"
+      ]
+    ],
+    "seo_title": "Apskaitos programa apskaitos biurams"
+  }
+]

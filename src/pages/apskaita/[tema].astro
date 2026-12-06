@@ -1,0 +1,73 @@
+---
+import Base from '../../layouts/Base.astro';
+import ap from '../../data/apskaita.json';
+import temos from '../../data/temos.json';
+import settings from '../../data/settings.json';
+import { routes, t } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return temos.map((tema) => ({ params: { tema: tema.slug }, props: { tema } }));
+}
+const { tema } = Astro.props as { tema: (typeof temos)[number] };
+const tr = t('lt');
+const site = Astro.site!;
+const path = `/apskaita/${tema.slug}/`;
+const linked = new Set(tema.links.map(([, h]) => h));
+const others = temos.filter((x) => x.slug !== tema.slug && !linked.has(`/apskaita/${x.slug}/`));
+const articleLd = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: tema.title, description: tema.description, inLanguage: 'lt',
+  datePublished: '2026-12-06', dateModified: '2026-12-06', mainEntityOfPage: new URL(path, site).href,
+  about: { '@type': 'SoftwareApplication', name: 'DENERO Apskaita', url: ap.login_url },
+  author: { '@type': 'Organization', name: settings.company_name, url: site.href },
+  publisher: { '@type': 'Organization', '@id': new URL('/#organization', site).href, name: settings.company_name, logo: { '@type': 'ImageObject', url: new URL('/brand/denero-logo-email.png', site).href } },
+  image: new URL('/og-image.png', site).href,
+};
+const crumbsLd = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'DENERO Apskaita', item: new URL('/', site).href },
+    { '@type': 'ListItem', position: 2, name: tema.nav, item: new URL(path, site).href },
+  ],
+};
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: tema.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Base lang="lt" title={tema.seo_title} description={tema.description} alternates={{ lt: path }} jsonLd={[articleLd, crumbsLd, faqLd]}>
+  <section class="hero page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={routes.home.lt}>{tr('nav.apskaita')}</a> / {tema.nav}</nav>
+      <span class="eyebrow">DENERO Apskaita</span>
+      <h1>{tema.title}</h1>
+      <p>{tema.lead}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container article">
+      {tema.sections.map((s) => (
+        <div class="article-block">
+          <h2>{s.h}</h2>
+          {s.p.map((p) => <p>{p}</p>)}
+        </div>
+      ))}
+      <div class="article-sum">
+        <h2>Kaip tai daroma DENERO Apskaitoje</h2>
+        <ul class="fact-list">{tema.denero.map((d) => <li>{d}</li>)}</ul>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href={ap.trial_url} data-umami-event="Išbandyti demo (tema)">Išbandyti demo įmonę</a>
+          <a class="btn btn--outline" href={ap.register_url} data-umami-event="Registruotis (tema)">Registruotis</a>
+          <a class="btn btn--outline" href="/#planai">Planai ir kainos</a>
+        </div>
+      </div>
+      <section class="faq faq--wide">
+        <h2>Dažni klausimai</h2>
+        {tema.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </section>
+      <div class="related">
+        <h2>Taip pat skaitykite</h2>
+        <ul class="fact-list">
+          {tema.links.map(([k, href]) => <li><a href={href}>{k}</a></li>)}
+          {others.map((o) => <li><a href={`/apskaita/${o.slug}/`}>{o.nav}</a></li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+</Base>

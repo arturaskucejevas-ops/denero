@@ -3,13 +3,13 @@ title: "DENERO Apskaita"
 summary: "Online accounting software: purchases, sales, inventory, fixed assets, cash desk, tax reports and e-commerce integrations. From €5 / month."
 icon: doc
 order: 1
-cta_url: "https://apskaita.denero.eu"
+cta_url: "https://apskaita.denero.eu/prisijungti"
 cta_label: "Log in"
 price: "from €5 / month + VAT"
 seo_title: "DENERO Apskaita – online accounting software"
 seo_description: "DENERO Apskaita – online accounting software: purchases, sales, inventory, fixed assets, cash desk, i.VAZ, tax reports. Plans from €5 / month."
 ---
-**DENERO Apskaita** is accounting software that runs in your browser at [apskaita.denero.eu](https://apskaita.denero.eu). It is built for small, growing and larger companies as well as accounting firms.
+**DENERO Apskaita** is accounting software that runs in your browser at [apskaita.denero.eu](https://apskaita.denero.eu/prisijungti). It is built for small, growing and larger companies as well as accounting firms.
 
 ## Modules
 

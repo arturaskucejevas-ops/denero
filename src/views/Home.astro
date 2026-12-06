@@ -6,6 +6,7 @@ import Testimonials from '../components/Testimonials.astro';
 import Icon from '../components/Icon.astro';
 import VideoCard from '../components/VideoCard.astro';
 import { featuredVideos, tutorialsPath, videos } from '../i18n/videos';
+import temos from '../data/temos.json';
 import ap from '../data/apskaita.json';
 import settings from '../data/settings.json';
 import { routes, t, alt, detailPath, type Lang } from '../i18n/ui';
@@ -24,7 +25,7 @@ const appLd = {
   name: 'DENERO Apskaita', alternateName: lang === 'lt' ? 'DENERO apskaitos programa' : 'DENERO accounting software',
   applicationCategory: 'BusinessApplication', applicationSubCategory: lang === 'lt' ? 'Apskaitos programa' : 'Accounting software',
   operatingSystem: 'Web', inLanguage: ['lt', 'en'], countriesSupported: 'LT',
-  description: a.seo_description, url: homeUrl, installUrl: login,
+  description: a.seo_description, url: homeUrl, installUrl: ap.register_url, sameAs: [ap.login_url],
   featureList: a.features.map((f: any) => f.title).join(', '),
   keywords: settings.seo[lang].keywords,
   screenshot: new URL('/og-image.png', site).href,
@@ -118,6 +119,7 @@ const months = lang === 'lt' ? ['Sau', 'Vas', 'Kov', 'Bal', 'Geg', 'Bir'] : ['Ja
           </div>
         ))}
       </div>
+      {lang === 'lt' && <ul class="topic-links">{temos.map((x) => <li><a href={`/apskaita/${x.slug}/`}>{x.nav}</a></li>)}</ul>}
     </div>
   </section>
 
@@ -131,8 +133,8 @@ const months = lang === 'lt' ? ['Sau', 'Vas', 'Kov', 'Bal', 'Geg', 'Bir'] : ['Ja
           {a.trial_steps.map((s) => <li><strong>{s.title}</strong><span>{s.text}</span></li>)}
         </ol>
         <div class="hero-actions">
-          <a class="btn btn--primary btn--lg" href={login} data-umami-event="Išbandyti demo">{a.trial_cta}</a>
-          <a class="btn btn--outline btn--lg" href={login} data-umami-event="Registruoti įmonę">{a.trial_demo}</a>
+          <a class="btn btn--primary btn--lg" href={ap.trial_url} data-umami-event="Išbandyti demo">{a.trial_cta}</a>
+          <a class="btn btn--outline btn--lg" href={ap.register_url} data-umami-event="Registruoti įmonę">{a.trial_demo}</a>
         </div>
       </div>
       <figure class="trial-shot">
@@ -242,7 +244,7 @@ const months = lang === 'lt' ? ['Sau', 'Vas', 'Kov', 'Bal', 'Geg', 'Bir'] : ['Ja
               </details>
             )}
             <a class={`btn ${p.popular || p.individual ? 'btn--primary' : 'btn--outline'} plan-cta`}
-               href={p.individual ? routes.contact[lang] : login}
+               href={p.individual ? routes.contact[lang] : ap.register_url}
                data-umami-event={`Planas: ${p.name}`}>{p.cta}</a>
           </article>
         ))}

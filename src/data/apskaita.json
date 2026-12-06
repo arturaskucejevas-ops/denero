@@ -1,5 +1,7 @@
 {
-  "login_url": "https://apskaita.denero.eu",
+  "login_url": "https://apskaita.denero.eu/prisijungti",
+  "register_url": "https://apskaita.denero.eu/registracija",
+  "trial_url": "https://apskaita.denero.eu/bandymas",
   "lt": {
     "eyebrow": "Lietuviška apskaitos programa",
     "title": "Apskaitos programa, kuri dirba už jus",

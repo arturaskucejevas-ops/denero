@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import fsA from '../data/factsheet.json';
 import fsD from '../data/factsheet-digitsf.json';
 import ap from '../data/apskaita.json';
+import temos from '../data/temos.json';
 import settings from '../data/settings.json';
 import { routes, t, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; product?: 'apskaita' | 'digitsf' }
@@ -20,7 +21,7 @@ const appLd = {
   '@context': 'https://schema.org', '@type': 'SoftwareApplication',
   name, description: f.long, url: new URL(isA ? (lang === 'lt' ? '/' : '/en/') : (lang === 'lt' ? '/sprendimai/denero-digitsf/' : '/en/solutions/denero-digitsf/'), site).href,
   applicationCategory: 'BusinessApplication', applicationSubCategory: isA ? (lang === 'lt' ? 'Apskaitos programa' : 'Accounting software') : (lang === 'lt' ? 'Sąskaitų faktūrų atpažinimo programa' : 'Invoice recognition software'),
-  operatingSystem: 'Web', countriesSupported: 'LT', inLanguage: ['lt', 'en'], installUrl: isA ? ap.login_url : 'https://digitsf.denero.eu/#/register', ...(isA ? {} : { operatingSystem: 'Web, Android, iOS' }),
+  operatingSystem: 'Web', countriesSupported: 'LT', inLanguage: ['lt', 'en'], installUrl: isA ? ap.register_url : 'https://digitsf.denero.eu/#/register', ...(isA ? {} : { operatingSystem: 'Web, Android, iOS' }),
   featureList: f.modules.join(', '),
   author: { '@id': new URL('/#organization', site).href },
   publisher: { '@type': 'Organization', '@id': new URL('/#organization', site).href, name: settings.company_name, url: site.href },
@@ -74,6 +75,7 @@ const appLd = {
         <p><a href={`mailto:${settings.email}`}>{settings.email}</a><br /><a href={`tel:${settings.phone.replace(/\s/g, '')}`}>{settings.phone}</a><br />{settings.company_name}, {settings.address}</p>
         <h2 class="mt-lg">{f.more_title}</h2>
         <ul class="fact-list">{f.more.map(([k, href]: [string, string]) => <li><a href={href}>{k}</a></li>)}</ul>
+        {isA && lang === 'lt' && <><h2 class="mt-lg">Temos</h2><ul class="fact-list">{temos.map((x) => <li><a href={`/apskaita/${x.slug}/`}>{x.nav}</a></li>)}</ul></>}
       </div>
     </div>
   </section>

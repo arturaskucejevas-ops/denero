@@ -32,6 +32,10 @@
         "Mažoms, augančioms ir didesnėms įmonėms bei buhalterinės apskaitos įmonėms"
       ],
       [
+        "Kelios įmonės",
+        "Kelios įmonės vienoje paskyroje – tinka apskaitos biurams"
+      ],
+      [
         "Kaina",
         "Nuo 5 € / mėn. + PVM (Startas), 10 € (Verslas), 18 € (Verslas+), individualus planas"
       ],
@@ -53,7 +57,7 @@
       ],
       [
         "Prisijungimas",
-        "apskaita.denero.eu"
+        "apskaita.denero.eu/prisijungti · registracija: apskaita.denero.eu/registracija · demo: apskaita.denero.eu/bandymas"
       ],
       [
         "Svetainė",
@@ -62,16 +66,20 @@
     ],
     "modules_title": "Moduliai",
     "modules": [
+      "Didžioji knyga, sąskaitų planas, periodai ir metų uždarymas",
+      "Pardavimai ir PVM sąskaitos faktūros, kreditinės sąskaitos",
       "Pirkimai",
-      "Pardavimai ir PVM sąskaitos faktūros",
       "Periodinės sąskaitos iš sutarčių",
+      "Kasa, banko išrašai, mokėjimų paketai ir valiutos",
       "Gautinos ir mokėtinos sumos, skolų suderinimo aktai",
+      "PVM deklaracijos (FR0600, FR0564), i.SAF",
+      "i.VAZ, SABIS e. sąskaitos",
+      "Intrastat, VIES, GPAIS pakuočių apskaita",
       "Atsargos (pajamavimas, nurašymas, savikaina FIFO / LIFO)",
       "Ilgalaikis turtas ir nusidėvėjimas (VAS ir PMĮ)",
-      "Kasa ir avanso apyskaitos",
-      "Mokėjimų paketai ir valiuta",
-      "Mokesčių ataskaitos, i.VAZ",
-      "Papildomai: sutartys, personalas ir darbo užmokestis, gamyba"
+      "Avanso apyskaitos",
+      "Darbo užmokestis ir personalas, sutartys, gamyba",
+      "Spaudiniai (PDF ir Word), duomenų importas ir eksportas, API"
     ],
     "integrations_title": "Integracijos",
     "integrations": [
@@ -141,6 +149,10 @@
         "Small, growing and larger companies, and accounting firms"
       ],
       [
+        "Multiple companies",
+        "Multiple companies in one account – suitable for accounting firms"
+      ],
+      [
         "Price",
         "From €5 / month + VAT (Start), €10 (Business), €18 (Business+), custom plan"
       ],
@@ -162,7 +174,7 @@
       ],
       [
         "Login",
-        "apskaita.denero.eu"
+        "apskaita.denero.eu/prisijungti · sign-up: apskaita.denero.eu/registracija · demo: apskaita.denero.eu/bandymas"
       ],
       [
         "Website",
@@ -171,16 +183,20 @@
     ],
     "modules_title": "Modules",
     "modules": [
+      "General ledger, chart of accounts, periods and year-end closing",
+      "Sales and VAT invoices, credit notes",
       "Purchases",
-      "Sales and VAT invoices",
       "Recurring invoices from contracts",
+      "Cash desk, bank statements, payment batches and currencies",
       "Receivables and payables, balance confirmation statements",
+      "VAT returns (FR0600, FR0564), i.SAF",
+      "i.VAZ, SABIS e-invoices",
+      "Intrastat, VIES, GPAIS packaging accounting",
       "Inventory (receipts, write-offs, FIFO / LIFO costing)",
       "Fixed assets and depreciation (two books)",
-      "Cash desk and advance reports",
-      "Payment batches and currencies",
-      "Tax reports, i.VAZ",
-      "Add-ons: contracts, HR and payroll, manufacturing"
+      "Advance reports",
+      "Payroll and HR, contracts, manufacturing",
+      "Printouts (PDF and Word), data import and export, API"
     ],
     "integrations_title": "Integrations",
     "integrations": [
