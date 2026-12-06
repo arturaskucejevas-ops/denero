@@ -1,6 +1,6 @@
 ---
 title: "DENERO DigitSF"
-eyebrow: "Invoice recognition"
+eyebrow: "Invoice recognition software"
 headline: "DENERO DigitSF – recognition of received invoices and transfer to accounting"
 summary: "Received invoices are recognized automatically, matched with suppliers, G/L accounts and dimensions, approved and transferred to accounting – without manual data entry."
 card_summary: "Recognition of received invoices: automatic matching with G/L accounts and dimensions, approval and transfer to accounting."
@@ -62,9 +62,19 @@ faq:
     answer: "Companies and accounting firms that receive many invoices and want to reduce manual data entry."
   - question: "How much does DENERO DigitSF cost?"
     answer: "The price depends on invoice volume and your needs. Fill in the enquiry form and we will send you an offer."
+  - question: "Does DENERO DigitSF recognize invoice lines?"
+    answer: "Yes. In addition to header data (supplier, VAT code, number, date, payment term and amounts), invoice lines are recognized and matched to the items and services register."
+  - question: "How do I know an invoice was recognized correctly?"
+    answer: "Recognition accuracy is shown for each invoice, and you only review what the system could not match."
+  - question: "Can several people work in DENERO DigitSF?"
+    answer: "Yes. The system supports multiple users, and each user sees their own pending approvals."
+  - question: "Who develops DENERO DigitSF?"
+    answer: "DENERO DigitSF is developed by DENERO, MB, a Lithuanian company (Vilnius) that also develops the accounting software DENERO Apskaita."
 ---
 **DENERO DigitSF** takes over the routine work with received invoices: the system recognizes invoice data, applies the supplier template, assigns G/L accounts and dimensions, and transfers approved invoices to accounting. You only review the exceptions.
 
 It is built for companies and accounting firms that receive many invoices every month and want to save time and avoid errors.
+
+All key information in one place – [DENERO DigitSF product information](/en/solutions/denero-digitsf/about/).
 
 Want to learn more or see a demo? Fill in the enquiry form below.

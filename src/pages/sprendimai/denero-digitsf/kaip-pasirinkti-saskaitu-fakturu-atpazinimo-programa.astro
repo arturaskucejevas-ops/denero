@@ -1,0 +1,60 @@
+---
+import Base from '../../../layouts/Base.astro';
+import settings from '../../../data/settings.json';
+const site = Astro.site!;
+const path = '/sprendimai/denero-digitsf/kaip-pasirinkti-saskaitu-fakturu-atpazinimo-programa/';
+const title = 'Kaip pasirinkti sąskaitų faktūrų atpažinimo programą: 10 kriterijų';
+const description = 'Kaip išsirinkti gautų sąskaitų faktūrų atpažinimo programą: eilučių atpažinimas, tikslumo kontrolė, tiekėjų šablonai, DK ir dimensijos, tvirtinimas, perdavimas į apskaitą ir kaina.';
+const criteria = [
+  { h: 'Kaip sąskaitos patenka į sistemą', p: 'Patikrinkite, ar sąskaitas galima ne tik įkelti rankiniu būdu, bet ir gauti automatiškai – kuo mažiau rankinio darbo, tuo greičiau jos apdorojamos.', d: 'Rankinis įkėlimas arba automatinis gavimas per API.' },
+  { h: 'Kokie duomenys atpažįstami', p: 'Vienos sistemos nuskaito tik sąskaitos antraštę (tiekėją, datą, sumą), kitos – ir kiekvieną eilutę. Jei apskaitote prekes, eilučių atpažinimas būtinas.', d: 'Tiekėjas, PVM kodas, numeris, data, mokėjimo terminas, sumos ir eilutės.' },
+  { h: 'Atpažinimo tikslumo kontrolė', p: 'Joks atpažinimas nėra 100 % tikslus. Svarbu, kad sistema parodytų, kur ji nėra tikra, ir jums tektų tikrinti tik tas vietas.', d: 'Kiekvienai sąskaitai rodomas atpažinimo tikslumas, o peržiūrėti reikia tik to, ko sistema negalėjo susieti.' },
+  { h: 'Ar sistema „išmoksta“ tiekėjus', p: 'Tas pačias tiekėjų sąskaitas gaunate kas mėnesį. Gera sistema leidžia vieną kartą nustatyti, kaip apskaityti tiekėjo sąskaitas, ir vėliau tai daro automatiškai.', d: 'Tiekėjų šablonai: patvirtinus šabloną, kitos to tiekėjo sąskaitos apdorojamos automatiškai.' },
+  { h: 'DK sąskaitos, PVM ir dimensijos', p: 'Atpažinti duomenis – tik pusė darbo. Sąskaitą dar reikia apskaityti: priskirti DK sąskaitą, PVM klasifikatorių, padalinį ar projektą.', d: 'Apskaitymas pagal eilutes (susiejant su prekėmis ir paslaugomis) arba viena suma, su DK sąskaita, PVM klasifikatoriumi ir dimensijomis (padalinys, projektas, automobilis).' },
+  { h: 'Tvirtinimo procesas', p: 'Įsitikinkite, kad sąskaitas gali tvirtinti atsakingi žmonės, o paprastas, pasikartojančias – sistema automatiškai pagal jūsų taisykles.', d: 'Tvirtina atsakingas žmogus arba sistema automatiškai, kai visos eilutės susietos ir suma neviršija ribos.' },
+  { h: 'Perdavimas į apskaitos sistemą', p: 'Atpažintos ir patvirtintos sąskaitos turi patekti į apskaitą be perrašinėjimo, o nepavykę perdavimai – būti iškart matomi.', d: 'Patvirtintos sąskaitos perduodamos į apskaitos sistemą; nepavykę perdavimai matomi iš karto.' },
+  { h: 'Komandos darbas', p: 'Jei sąskaitas tvarko keli žmonės, svarbu, kad kiekvienas matytų savo darbus ir niekas nepasimestų.', d: 'Keli naudotojai, kiekvienas mato savo laukiančius tvirtinimus.' },
+  { h: 'Rezultatų matomumas', p: 'Verta matyti, kiek sąskaitų apdorota, kokia dalis apdorojama automatiškai ir kiek laiko sutaupoma – taip įvertinsite investicijos naudą.', d: 'Apžvalga: apdorotų sąskaitų kiekis, automatizavimo lygis, sutaupytas laikas ir rizikos įspėjimai.' },
+  { h: 'Kaina pagal jūsų apimtis', p: 'Sąskaitų atpažinimo kaina dažniausiai priklauso nuo sąskaitų kiekio. Paskaičiuokite, kiek sąskaitų gaunate per mėnesį, ir palyginkite su sutaupomu darbo laiku.', d: 'Kaina pagal sąskaitų kiekį ir poreikius – atsiunčiame individualų pasiūlymą.' },
+];
+const articleLd = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: title, description, inLanguage: 'lt',
+  datePublished: '2026-12-06', dateModified: '2026-12-06', mainEntityOfPage: new URL(path, site).href,
+  author: { '@type': 'Organization', name: settings.company_name, url: site.href },
+  publisher: { '@type': 'Organization', '@id': new URL('/#organization', site).href, name: settings.company_name, logo: { '@type': 'ImageObject', url: new URL('/brand/denero-logo-email.png', site).href } },
+  image: new URL('/og-image.png', site).href,
+};
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: criteria.slice(0, 6).map((c) => ({ '@type': 'Question', name: `${c.h}: į ką atkreipti dėmesį renkantis sąskaitų faktūrų atpažinimo programą?`, acceptedAnswer: { '@type': 'Answer', text: c.p } })) };
+---
+<Base lang="lt" title={title} description={description} alternates={{ lt: path }} jsonLd={[articleLd, faqLd]}>
+  <section class="hero page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/sprendimai/">Sprendimai</a> / <a href="/sprendimai/denero-digitsf/">DENERO DigitSF</a> / Kaip pasirinkti sąskaitų atpažinimo programą</nav>
+      <span class="eyebrow">Gidas</span>
+      <h1>{title}</h1>
+      <p>Gautų sąskaitų faktūrų suvedimas – vienas daugiausiai laiko reikalaujančių apskaitos darbų. Šie 10 kriterijų padės palyginti sąskaitų atpažinimo sistemas ir išsirinkti tą, kuri iš tiesų sumažins rankinį darbą.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container article">
+      <ol class="criteria">
+        {criteria.map((c) => (
+          <li>
+            <h2>{c.h}</h2>
+            <p>{c.p}</p>
+            <p class="criteria-denero"><strong>DENERO DigitSF:</strong> {c.d}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="article-sum">
+        <h2>Trumpai</h2>
+        <p>Rinkdamiesi sąskaitų faktūrų atpažinimo programą, žiūrėkite ne tik į atpažinimo tikslumą, bet ir į tai, kas vyksta po jo: ar sistema atpažįsta eilutes, ar išmoksta tiekėjus, ar pati priskiria DK sąskaitas ir dimensijas, kaip vyksta tvirtinimas ir ar sąskaitos be klaidų pasiekia apskaitą. Geriausia – išbandyti su savo tikromis sąskaitomis.</p>
+        <p><strong>DENERO DigitSF</strong> – gautų sąskaitų faktūrų atpažinimo programa įmonėms ir buhalterinės apskaitos įmonėms. Parodysime, kaip ji veikia su jūsų sąskaitomis.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="/sprendimai/denero-digitsf/#uzklausa">Užsakyti demonstraciją</a>
+          <a class="btn btn--outline" href="/sprendimai/denero-digitsf/apie/">Apie DENERO DigitSF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

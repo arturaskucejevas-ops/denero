@@ -1,12 +1,12 @@
 ---
 title: "DENERO DigitSF"
-eyebrow: "Sąskaitų atpažinimas"
+eyebrow: "Sąskaitų faktūrų atpažinimo programa"
 headline: "DENERO DigitSF – gautų sąskaitų faktūrų atpažinimas ir perdavimas į apskaitą"
 summary: "Gautos sąskaitos faktūros automatiškai atpažįstamos, susiejamos su tiekėjais, DK sąskaitomis ir dimensijomis, patvirtinamos ir perduodamos į apskaitą – be rankinio duomenų suvedimo."
 card_summary: "Gautų sąskaitų faktūrų atpažinimas: automatinis susiejimas su DK ir dimensijomis, tvirtinimas ir perdavimas į apskaitą."
 icon: doc
 order: 2
-seo_title: "DENERO DigitSF – sąskaitų faktūrų atpažinimas"
+seo_title: "DENERO DigitSF – sąskaitų faktūrų atpažinimo programa"
 seo_description: "DENERO DigitSF – gautų sąskaitų faktūrų atpažinimas: tiekėjų šablonai, susiejimas su DK sąskaitomis ir dimensijomis, tvirtinimas ir perdavimas į apskaitą."
 gallery:
   - src: /sprendimai/denero-digitsf/apzvalga.jpg
@@ -62,9 +62,19 @@ faq:
     answer: "Įmonėms ir buhalterinės apskaitos įmonėms, kurios gauna daug sąskaitų faktūrų ir nori sumažinti rankinį duomenų suvedimą."
   - question: "Kiek kainuoja DENERO DigitSF?"
     answer: "Kaina priklauso nuo sąskaitų kiekio ir poreikių. Užpildykite užklausos formą – atsiųsime pasiūlymą."
+  - question: "Ar DENERO DigitSF atpažįsta sąskaitos eilutes?"
+    answer: "Taip. Be antraštės duomenų (tiekėjo, PVM kodo, numerio, datos, mokėjimo termino ir sumų) atpažįstamos ir sąskaitos eilutės, kurios susiejamos su prekių ir paslaugų registru."
+  - question: "Kaip žinoti, ar sąskaita atpažinta teisingai?"
+    answer: "Kiekvienai sąskaitai rodomas atpažinimo tikslumas, o peržiūrėti reikia tik tai, ko sistema negalėjo susieti."
+  - question: "Ar su DENERO DigitSF gali dirbti keli žmonės?"
+    answer: "Taip. Sistema skirta keliems naudotojams, kiekvienas mato savo laukiančius tvirtinimus."
+  - question: "Kas kuria DENERO DigitSF?"
+    answer: "DENERO DigitSF kuria Lietuvos įmonė DENERO, MB (Vilnius), kuri taip pat kuria apskaitos programą DENERO Apskaita."
 ---
 **DENERO DigitSF** perima rutininį gautų sąskaitų faktūrų darbą: sistema atpažįsta sąskaitos duomenis, pritaiko tiekėjo šabloną, priskiria DK sąskaitas ir dimensijas, o patvirtintas sąskaitas perduoda į apskaitą. Jums lieka peržiūrėti tik išimtis.
 
 Sprendimas skirtas įmonėms ir buhalterinės apskaitos įmonėms, kurios kas mėnesį gauna daug sąskaitų ir nori sutaupyti laiko bei išvengti klaidų.
+
+Visa pagrindinė informacija vienoje vietoje – [DENERO DigitSF produkto informacija](/sprendimai/denero-digitsf/apie/). Renkatės sistemą? Skaitykite gidą [Kaip pasirinkti sąskaitų faktūrų atpažinimo programą](/sprendimai/denero-digitsf/kaip-pasirinkti-saskaitu-fakturu-atpazinimo-programa/).
 
 Norite sužinoti daugiau ar pamatyti demonstraciją? Užpildykite užklausos formą žemiau.

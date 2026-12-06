@@ -1,31 +1,37 @@
 ---
 import Base from '../layouts/Base.astro';
-import fs from '../data/factsheet.json';
+import fsA from '../data/factsheet.json';
+import fsD from '../data/factsheet-digitsf.json';
 import ap from '../data/apskaita.json';
 import settings from '../data/settings.json';
 import { routes, t, type Lang } from '../i18n/ui';
-interface Props { lang: Lang }
-const { lang } = Astro.props;
-const f = fs[lang];
+interface Props { lang: Lang; product?: 'apskaita' | 'digitsf' }
+const { lang, product = 'apskaita' } = Astro.props;
 const tr = t(lang);
+const isA = product === 'apskaita';
+const fs: any = isA ? fsA : fsD;
+const f = fs[lang];
+const name = isA ? 'DENERO Apskaita' : 'DENERO DigitSF';
+const eyebrow = isA ? ap[lang].eyebrow : f.eyebrow;
+const crumb: [string, string] = isA ? [tr('nav.apskaita'), routes.home[lang]] : f.crumb;
 const site = Astro.site!;
 const plans = ap[lang].plans.filter((p: any) => p.price_m);
 const appLd = {
   '@context': 'https://schema.org', '@type': 'SoftwareApplication',
-  name: 'DENERO Apskaita', description: f.long, url: new URL(lang === 'lt' ? '/' : '/en/', site).href,
-  applicationCategory: 'BusinessApplication', applicationSubCategory: lang === 'lt' ? 'Apskaitos programa' : 'Accounting software',
-  operatingSystem: 'Web', inLanguage: ['lt', 'en'], countriesSupported: 'LT', installUrl: ap.login_url,
+  name, description: f.long, url: new URL(isA ? (lang === 'lt' ? '/' : '/en/') : (lang === 'lt' ? '/sprendimai/denero-digitsf/' : '/en/solutions/denero-digitsf/'), site).href,
+  applicationCategory: 'BusinessApplication', applicationSubCategory: isA ? (lang === 'lt' ? 'Apskaitos programa' : 'Accounting software') : (lang === 'lt' ? 'Sąskaitų faktūrų atpažinimo programa' : 'Invoice recognition software'),
+  operatingSystem: 'Web', countriesSupported: 'LT', ...(isA ? { inLanguage: ['lt', 'en'], installUrl: ap.login_url } : {}),
   featureList: f.modules.join(', '),
   author: { '@id': new URL('/#organization', site).href },
   publisher: { '@type': 'Organization', '@id': new URL('/#organization', site).href, name: settings.company_name, url: site.href },
-  offers: { '@type': 'AggregateOffer', priceCurrency: 'EUR', lowPrice: Math.min(...plans.map((p: any) => p.price_m)), highPrice: Math.max(...plans.map((p: any) => p.price_m)), offerCount: plans.length },
+  ...(isA ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'EUR', lowPrice: Math.min(...plans.map((p: any) => p.price_m)), highPrice: Math.max(...plans.map((p: any) => p.price_m)), offerCount: plans.length } } : {}),
 };
 ---
 <Base lang={lang} title={f.title} description={f.seo_description} alternates={{ lt: fs.lt.path, en: fs.en.path }} jsonLd={[appLd]}>
   <section class="hero page-hero">
     <div class="container">
-      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={routes.home[lang]}>{tr('nav.apskaita')}</a> / {f.h1}</nav>
-      <span class="eyebrow">{ap[lang].eyebrow}</span>
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={crumb[1]}>{crumb[0]}</a> / {f.h1}</nav>
+      <span class="eyebrow">{eyebrow}</span>
       <h1>{f.h1}</h1>
       <p>{f.lead}</p>
     </div>
@@ -35,14 +41,14 @@ const appLd = {
       <div>
         <h2>{f.facts_title}</h2>
         <dl class="facts">
-          {f.facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+          {f.facts.map(([k, v]: [string, string]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
         </dl>
       </div>
       <div>
         <h2>{f.modules_title}</h2>
-        <ul class="fact-list">{f.modules.map((m) => <li>{m}</li>)}</ul>
+        <ul class="fact-list">{f.modules.map((m: string) => <li>{m}</li>)}</ul>
         <h2 class="mt-lg">{f.integrations_title}</h2>
-        <ul class="chips">{f.integrations.map((m) => <li>{m}</li>)}</ul>
+        <ul class="chips">{f.integrations.map((m: string) => <li>{m}</li>)}</ul>
       </div>
     </div>
   </section>
@@ -67,7 +73,7 @@ const appLd = {
         <h2>{f.contact_title}</h2>
         <p><a href={`mailto:${settings.email}`}>{settings.email}</a><br /><a href={`tel:${settings.phone.replace(/\s/g, '')}`}>{settings.phone}</a><br />{settings.company_name}, {settings.address}</p>
         <h2 class="mt-lg">{f.more_title}</h2>
-        <ul class="fact-list">{f.more.map(([k, href]) => <li><a href={href}>{k}</a></li>)}</ul>
+        <ul class="fact-list">{f.more.map(([k, href]: [string, string]) => <li><a href={href}>{k}</a></li>)}</ul>
       </div>
     </div>
   </section>

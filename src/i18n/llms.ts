@@ -1,6 +1,7 @@
 import settings from '../data/settings.json';
 import ap from '../data/apskaita.json';
 import fs from '../data/factsheet.json';
+import fsd from '../data/factsheet-digitsf.json';
 import { videos, videoPath, watchUrl, humanDuration } from './videos';
 import testimonials from '../data/testimonials.json';
 import { routes, detailPath, type Lang } from './ui';
@@ -60,6 +61,9 @@ export async function buildLlmsTxt(site: URL) {
   out.push('## DENERO Apskaita – produkto faktai / product facts', '');
   for (const [k, v] of fs.lt.facts) out.push(`- ${k}: ${v}`);
   out.push(`- Moduliai: ${fs.lt.modules.join('; ')}`, `- Integracijos: ${fs.lt.integrations.join(', ')}`, `- Produkto puslapis: ${abs(fs.lt.path, site)} · EN: ${abs(fs.en.path, site)}`, `- Gidas: ${abs('/apskaita/kaip-pasirinkti-apskaitos-programa/', site)}`, '', fs.lt.long, '', fs.en.long, '');
+  out.push('## DENERO DigitSF – produkto faktai / product facts', '');
+  for (const [k, v] of fsd.lt.facts) out.push(`- ${k}: ${v}`);
+  out.push(`- Galimybės: ${fsd.lt.modules.join('; ')}`, `- Produkto puslapis: ${abs(fsd.lt.path, site)} · EN: ${abs(fsd.en.path, site)}`, `- Gidas: ${abs('/sprendimai/denero-digitsf/kaip-pasirinkti-saskaitu-fakturu-atpazinimo-programa/', site)}`, '', fsd.lt.long, '', fsd.en.long, '');
   out.push('## DENERO Apskaita', '',
     `- LT: ${ap.lt.text} ${abs('/', site)}`,
     `- EN: ${ap.en.text} ${abs('/en/', site)}`,
