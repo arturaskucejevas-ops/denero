@@ -40,6 +40,11 @@ const solutions = defineCollection({
     price_period: z.string().optional(),       // pvz. „P1Y“ (metai)
     cta_url: z.string().optional(),            // papildomas mygtukas, pvz. prisijungimas
     cta_label: z.string().optional(),
+    cta2_url: z.string().optional(),           // antras mygtukas, pvz. registracija / prisijungimas
+    cta2_label: z.string().optional(),
+    og_image: z.string().optional(),           // dalijimosi paveikslėlis
+    os: z.string().optional(),                 // operacinė sistema (Google duomenims)
+    same_as: z.array(z.string()).default([]),  // tas pats produktas kitose svetainėse
   }),
 });
 

@@ -6,8 +6,17 @@ summary: "Received invoices are recognized automatically, matched with suppliers
 card_summary: "Recognition of received invoices: automatic matching with G/L accounts and dimensions, approval and transfer to accounting."
 icon: doc
 order: 2
-cta_url: "https://digitsf.denero.eu"
-cta_label: "Log in"
+cta_url: "https://digitsf.denero.eu/#/register"
+cta_label: "Register a company"
+cta2_url: "https://digitsf.denero.eu/#/login"
+cta2_label: "Log in"
+price: "From €0"
+price_note: "pay as you go or choose a plan"
+price_amount: 0
+os: "Web (naršyklė), Android, iOS"
+og_image: "/og/digitsf.png"
+same_as:
+  - "https://digitsf.denero.eu/apie/"
 seo_title: "DENERO DigitSF – invoice recognition software"
 seo_description: "DENERO DigitSF – recognition of received invoices: supplier templates, matching with G/L accounts and dimensions, approval and transfer to accounting."
 gallery:
@@ -73,7 +82,7 @@ faq:
   - question: "Which languages does DENERO DigitSF support?"
     answer: "The interface is available in Lithuanian and English."
   - question: "How much does DENERO DigitSF cost?"
-    answer: "Plans are available without or with a subscription – subscription plans come with price discounts. The price depends on invoice volume: fill in the enquiry form and we will send you an offer."
+    answer: "From €0 – pay as you go or choose a plan. Subscription plans come with price discounts. You can register your company yourself; for larger volumes fill in the enquiry form and we will send you an offer."
   - question: "Does DENERO DigitSF recognize invoice lines?"
     answer: "Yes. In addition to header data (supplier, VAT code, number, date, payment term and amounts), invoice lines are recognized and matched to the items and services register."
   - question: "How do I know an invoice was recognized correctly?"
@@ -90,3 +99,5 @@ It is built for companies and accounting firms that receive many invoices every 
 All key information in one place – [DENERO DigitSF product information](/en/solutions/denero-digitsf/about/).
 
 Want to learn more or see a demo? Fill in the enquiry form below.
+
+More about DigitSF in the system itself: [digitsf.denero.eu/apie](https://digitsf.denero.eu/apie/).

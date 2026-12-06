@@ -20,14 +20,14 @@ const appLd = {
   '@context': 'https://schema.org', '@type': 'SoftwareApplication',
   name, description: f.long, url: new URL(isA ? (lang === 'lt' ? '/' : '/en/') : (lang === 'lt' ? '/sprendimai/denero-digitsf/' : '/en/solutions/denero-digitsf/'), site).href,
   applicationCategory: 'BusinessApplication', applicationSubCategory: isA ? (lang === 'lt' ? 'Apskaitos programa' : 'Accounting software') : (lang === 'lt' ? 'Sąskaitų faktūrų atpažinimo programa' : 'Invoice recognition software'),
-  operatingSystem: 'Web', countriesSupported: 'LT', inLanguage: ['lt', 'en'], installUrl: isA ? ap.login_url : 'https://digitsf.denero.eu', ...(isA ? {} : { operatingSystem: 'Web, Android, iOS' }),
+  operatingSystem: 'Web', countriesSupported: 'LT', inLanguage: ['lt', 'en'], installUrl: isA ? ap.login_url : 'https://digitsf.denero.eu/#/register', ...(isA ? {} : { operatingSystem: 'Web, Android, iOS' }),
   featureList: f.modules.join(', '),
   author: { '@id': new URL('/#organization', site).href },
   publisher: { '@type': 'Organization', '@id': new URL('/#organization', site).href, name: settings.company_name, url: site.href },
-  ...(isA ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'EUR', lowPrice: Math.min(...plans.map((p: any) => p.price_m)), highPrice: Math.max(...plans.map((p: any) => p.price_m)), offerCount: plans.length } } : {}),
+  ...(isA ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'EUR', lowPrice: Math.min(...plans.map((p: any) => p.price_m)), highPrice: Math.max(...plans.map((p: any) => p.price_m)), offerCount: plans.length } } : { offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR', availability: 'https://schema.org/InStock', description: lang === 'lt' ? 'Nuo 0 € – mokate tiek, kiek naudojate, arba pagal planą' : 'From €0 – pay as you go or choose a plan' }, sameAs: ['https://digitsf.denero.eu/apie/'] }),
 };
 ---
-<Base lang={lang} title={f.title} description={f.seo_description} alternates={{ lt: fs.lt.path, en: fs.en.path }} jsonLd={[appLd]}>
+<Base lang={lang} title={f.title} description={f.seo_description} alternates={{ lt: fs.lt.path, en: fs.en.path }} jsonLd={[appLd]} image={isA ? undefined : '/og/digitsf.png'}>
   <section class="hero page-hero">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={crumb[1]}>{crumb[0]}</a> / {f.h1}</nav>

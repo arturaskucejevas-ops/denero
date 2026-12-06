@@ -14,15 +14,16 @@ interface Props {
   alternates: Partial<Alternates> & { lt: string };  // to paties puslapio adresai kita kalba (en – jei yra vertimas)
   noindex?: boolean;
   jsonLd?: Record<string, unknown>[];
+  image?: string;          // dalijimosi paveikslėlis (jei kitoks nei bendras)
 }
-const { lang, title, description, keywords, alternates, noindex = false, jsonLd = [] } = Astro.props;
+const { lang, title, description, keywords, alternates, noindex = false, jsonLd = [], image } = Astro.props;
 const seo = settings.seo[lang];
 const fullTitle = title ? `${title} | ${settings.short_name}` : `${seo.default_title} | ${settings.short_name}`;
 const desc = description || seo.default_description;
 const kw = [keywords, seo.keywords].filter(Boolean).join(', ');
 const site = Astro.site!;
 const canonical = new URL(Astro.url.pathname, site).href;
-const ogImage = new URL(settings.og_image, site).href;
+const ogImage = new URL(image || settings.og_image, site).href;
 const locale = lang === 'lt' ? 'lt_LT' : 'en_GB';
 
 const org = {

@@ -36,7 +36,10 @@ const crumbs = {
   ],
 };
 const provider = { '@type': 'Organization', name: settings.company_name, url: site.href };
-const offer = d.price_amount != null ? {
+const offer = d.price_amount != null && !d.price_period ? {
+  '@type': 'Offer', price: d.price_amount, priceCurrency: 'EUR', url: pageUrl, availability: 'https://schema.org/InStock',
+  ...(d.price_note ? { description: `${d.price} – ${d.price_note}` } : {}),
+} : d.price_amount != null ? {
   '@type': 'Offer', price: d.price_amount, priceCurrency: 'EUR', url: pageUrl,
   availability: 'https://schema.org/InStock',
   priceSpecification: {
@@ -48,10 +51,11 @@ const mainLd = isSolution && !d.coming_soon
   ? {
       '@context': 'https://schema.org', '@type': 'SoftwareApplication',
       name: d.title, description: d.seo_description || d.summary, url: pageUrl,
-      applicationCategory: 'BusinessApplication', operatingSystem: 'Microsoft Power BI (web, Windows, iOS, Android)',
+      applicationCategory: 'BusinessApplication', operatingSystem: d.os || 'Microsoft Power BI (web, Windows, iOS, Android)',
       ...(d.reports?.length ? { featureList: d.reports.join(', ') } : {}),
       ...(gallery.length ? { screenshot: gallery.map((g: any) => new URL(g.src, site).href) } : {}),
       publisher: provider, ...(offer ? { offers: offer } : {}),
+      ...(d.same_as?.length ? { sameAs: d.same_as } : {}), ...(d.cta2_url ? { installUrl: d.cta_url } : {}),
     }
   : {
       '@context': 'https://schema.org', '@type': 'Service',
@@ -67,7 +71,7 @@ const related = (await getOfferings(kind, lang)).filter((e) => e.id !== entry.id
 const benefits: string[] = d.benefits ?? [];
 const subject = `${lang === 'lt' ? 'Užklausa dėl' : 'Enquiry about'}: ${d.title}`;
 ---
-<Base lang={lang} title={d.seo_title || d.title} description={d.seo_description || d.summary} alternates={alternates} jsonLd={[crumbs, mainLd, ...faqLd]}>
+<Base lang={lang} title={d.seo_title || d.title} description={d.seo_description || d.summary} alternates={alternates} jsonLd={[crumbs, mainLd, ...faqLd]} image={d.og_image}>
   <section class="hero page-hero">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -78,8 +82,9 @@ const subject = `${lang === 'lt' ? 'Užklausa dėl' : 'Enquiry about'}: ${d.titl
       <p>{d.summary}</p>
       {(isSolution || d.price || d.coming_soon) && (
         <div class="hero-actions">
-          {d.cta_url && <a class="btn btn--primary" href={d.cta_url}>{d.cta_label}</a>}
-          <a class={`btn ${d.cta_url ? 'btn--ghost' : 'btn--primary'}`} href="#uzklausa" data-umami-event="Domina mygtukas">{tr('solution.cta')}</a>
+          {d.cta_url && <a class="btn btn--primary" href={d.cta_url} data-umami-event={d.cta_label}>{d.cta_label}</a>}
+          {d.cta2_url && <a class="btn btn--ghost" href={d.cta2_url} data-umami-event={d.cta2_label}>{d.cta2_label}</a>}
+          <a class={`btn ${d.cta_url ? (d.cta2_url ? 'btn--link' : 'btn--ghost') : 'btn--primary'}`} href="#uzklausa" data-umami-event="Domina mygtukas">{tr('solution.cta')}</a>
           {d.price && <span class="price-pill"><strong>{d.price}</strong>{d.price_note && <small>{d.price_note}</small>}</span>}
           {d.coming_soon && <span class="badge badge--soon">{tr('solution.coming_soon')}</span>}
         </div>

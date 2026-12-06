@@ -6,8 +6,17 @@ summary: "Gautos sąskaitos faktūros automatiškai atpažįstamos, susiejamos s
 card_summary: "Gautų sąskaitų faktūrų atpažinimas: automatinis susiejimas su DK ir dimensijomis, tvirtinimas ir perdavimas į apskaitą."
 icon: doc
 order: 2
-cta_url: "https://digitsf.denero.eu"
-cta_label: "Prisijungti"
+cta_url: "https://digitsf.denero.eu/#/register"
+cta_label: "Registruoti įmonę"
+cta2_url: "https://digitsf.denero.eu/#/login"
+cta2_label: "Prisijungti"
+price: "Nuo 0 €"
+price_note: "mokate tiek, kiek naudojate, arba pagal planą"
+price_amount: 0
+os: "Web (naršyklė), Android, iOS"
+og_image: "/og/digitsf.png"
+same_as:
+  - "https://digitsf.denero.eu/apie/"
 seo_title: "DENERO DigitSF – sąskaitų faktūrų atpažinimo programa"
 seo_description: "DENERO DigitSF – gautų sąskaitų faktūrų atpažinimas: tiekėjų šablonai, susiejimas su DK sąskaitomis ir dimensijomis, tvirtinimas ir perdavimas į apskaitą."
 gallery:
@@ -73,7 +82,7 @@ faq:
   - question: "Kokiomis kalbomis veikia DENERO DigitSF?"
     answer: "Sąsaja yra lietuvių ir anglų kalbomis."
   - question: "Kiek kainuoja DENERO DigitSF?"
-    answer: "Galimi planai be abonemento arba su abonementu – su abonementu taikomos kainų nuolaidos. Kaina priklauso nuo sąskaitų kiekio: užpildykite užklausos formą ir atsiųsime pasiūlymą."
+    answer: "Nuo 0 € – mokate tiek, kiek naudojate, arba pagal planą. Su abonementu taikomos kainų nuolaidos. Įmonę galite užregistruoti patys, o dėl didesnių apimčių – užpildykite užklausos formą ir atsiųsime pasiūlymą."
   - question: "Ar DENERO DigitSF atpažįsta sąskaitos eilutes?"
     answer: "Taip. Be antraštės duomenų (tiekėjo, PVM kodo, numerio, datos, mokėjimo termino ir sumų) atpažįstamos ir sąskaitos eilutės, kurios susiejamos su prekių ir paslaugų registru."
   - question: "Kaip žinoti, ar sąskaita atpažinta teisingai?"
@@ -90,3 +99,5 @@ Sprendimas skirtas įmonėms ir buhalterinės apskaitos įmonėms, kurios kas m�
 Visa pagrindinė informacija vienoje vietoje – [DENERO DigitSF produkto informacija](/sprendimai/denero-digitsf/apie/). Renkatės sistemą? Skaitykite gidą [Kaip pasirinkti sąskaitų faktūrų atpažinimo programą](/sprendimai/denero-digitsf/kaip-pasirinkti-saskaitu-fakturu-atpazinimo-programa/).
 
 Norite sužinoti daugiau ar pamatyti demonstraciją? Užpildykite užklausos formą žemiau.
+
+Daugiau apie DigitSF – ir pačioje sistemoje: [digitsf.denero.eu/apie](https://digitsf.denero.eu/apie/).
