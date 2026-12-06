@@ -6,7 +6,7 @@ import { routes, t } from '../../i18n/ui';
 const tr = t('lt');
 const site = Astro.site!;
 const path = '/apskaita/kaip-pasirinkti-apskaitos-programa/';
-const title = 'Kaip pasirinkti apskaitos programą įmonei: 10 kriterijų';
+const title = 'Kaip pasirinkti apskaitos programą įmonei: 11 kriterijų';
 const description = 'Kaip išsirinkti apskaitos programą įmonei: kaina, moduliai, i.VAZ, e. prekybos integracijos, vartotojai, debesų sprendimas ir perėjimas iš kitos sistemos.';
 const criteria = [
   { h: 'Internetinė ar diegiama programa', p: 'Internetinė (debesų) apskaitos programa veikia naršyklėje – nereikia diegti, atnaujinimai vyksta automatiškai, o dirbti galima iš bet kur. Diegiama programa reikalauja savo serverio ar kompiuterio priežiūros.', d: 'Internetinė – veikia naršyklėje, diegti nereikia.' },
@@ -17,7 +17,8 @@ const criteria = [
   { h: 'El. prekybos ir mokėjimų integracijos', p: 'Jei parduodate internetu, patikrinkite, ar programa jungiasi su jūsų el. parduotuve ir mokėjimų sistemomis – tai sutaupo daug rankinio darbo.', d: 'WooCommerce, Shopify, PrestaShop, Paysera, Montonio ir integracijų API.' },
   { h: 'Darbo greitis kasdien', p: 'Kiek laiko užtrunka išrašyti sąskaitą, suvesti pirkimą ar pamatyti skolas? Paprašykite demonstracijos arba išbandykite patys.', d: 'Pvz., PVM sąskaita faktūra su PDF – per ~25 sekundes (žr. vaizdo pamoką).' },
   { h: 'Ataskaitos ir skolų kontrolė', p: 'Gera programa iškart parodo gautinas ir mokėtinas sumas, vėluojančius mokėjimus ir leidžia greitai suformuoti skolų suderinimo aktus.', d: 'Gautinos sumos pagal vėlavimo laikotarpius, skolų suderinimo aktas PDF vienu paspaudimu.' },
-  { h: 'Perėjimas iš kitos programos', p: 'Jei jau naudojate apskaitos programą, pasiteiraukite, kaip bus perkelti duomenys ir kiek tai užtruks.', d: 'Duomenų perkėlimas aptariamas individualiai.' },
+  { h: 'Perėjimas iš kitos programos', p: 'Jei jau naudojate apskaitos programą, pasiteiraukite, kaip bus perkelti duomenys ir kiek tai užtruks.', d: 'Duomenis galima perkelti iš bet kurios kitos apskaitos sistemos – perkėlimą padedame įgyvendinti.' },
+  { h: 'Kur saugomi duomenys', p: 'Apskaitos duomenys yra jautrūs – pasiteiraukite, kurioje šalyje jie saugomi ir kas prie jų turi prieigą.', d: 'Duomenys saugomi Lietuvos serveriuose.' },
   { h: 'Galimybė išbandyti', p: 'Prieš apsisprendžiant verta pačiam išbandyti programą su pavyzdiniais duomenimis.', d: 'Demo įmonė – 1 mėnesį nemokamai, be registracijos.' },
 ];
 const articleLd = {
@@ -35,7 +36,7 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={routes.home.lt}>{tr('nav.apskaita')}</a> / Kaip pasirinkti apskaitos programą</nav>
       <span class="eyebrow">Gidas</span>
       <h1>{title}</h1>
-      <p>Apskaitos programa – vienas svarbiausių įmonės įrankių. Šie 10 kriterijų padės palyginti sistemas ir išsirinkti tą, kuri tiks jūsų įmonei ne tik šiandien, bet ir augant.</p>
+      <p>Apskaitos programa – vienas svarbiausių įmonės įrankių. Šie 11 kriterijų padės palyginti sistemas ir išsirinkti tą, kuri tiks jūsų įmonei ne tik šiandien, bet ir augant.</p>
     </div>
   </section>
   <section class="section">

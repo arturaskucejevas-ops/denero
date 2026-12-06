@@ -320,11 +320,15 @@
       },
       {
         "q": "Ar galima pereiti į DENERO Apskaitą iš kitos apskaitos programos?",
-        "a": "Taip. Duomenų perkėlimą iš kitų sistemų aptariame individualiai – susisiekite, įvertinsime jūsų duomenis ir pasiūlysime, kaip juos perkelti."
+        "a": "Taip. Duomenis galima perkelti iš bet kurios kitos apskaitos sistemos, o perkėlimą padedame įgyvendinti – susisiekite, įvertinsime jūsų duomenis ir viską suplanuosime."
       },
       {
         "q": "Kokiomis kalbomis veikia DENERO Apskaita?",
         "a": "Sistemos sąsaja yra lietuvių ir anglų kalbomis."
+      },
+      {
+        "q": "Kur saugomi DENERO Apskaitos duomenys?",
+        "a": "DENERO Apskaitos duomenys saugomi Lietuvos serveriuose."
       }
     ],
     "trial_badge": "1 mėnuo nemokamai",
@@ -661,11 +665,15 @@
       },
       {
         "q": "Can I switch to DENERO Apskaita from another accounting system?",
-        "a": "Yes. Data migration from other systems is discussed individually – contact us and we will assess your data and propose how to migrate it."
+        "a": "Yes. Data can be migrated from any other accounting system, and we help carry out the migration – contact us and we will assess your data and plan everything."
       },
       {
         "q": "Which languages does DENERO Apskaita support?",
         "a": "The user interface is available in Lithuanian and English."
+      },
+      {
+        "q": "Where is DENERO Apskaita data stored?",
+        "a": "DENERO Apskaita data is stored on servers in Lithuania."
       }
     ],
     "trial_badge": "1 month free",
