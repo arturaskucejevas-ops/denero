@@ -18,7 +18,7 @@
     ],
     "title": "Apie DENERO DigitSF – produkto informacija",
     "h1": "DENERO DigitSF – produkto informacija",
-    "lead": "Visa pagrindinė informacija apie gautų sąskaitų faktūrų atpažinimo programą DENERO DigitSF vienoje vietoje: kas tai, kam skirta, ką moka ir kas ją kuria.",
+    "lead": "Visa pagrindinė informacija apie gautų sąskaitų faktūrų atpažinimo programą DENERO DigitSF vienoje vietoje: kas tai, kam skirta, ką moka, kiek kainuoja ir kas ją kuria.",
     "seo_description": "DENERO DigitSF – gautų sąskaitų faktūrų atpažinimo programa: kategorija, kūrėjas, atpažįstami duomenys, tiekėjų šablonai, tvirtinimas, perdavimas į apskaitą ir kontaktai.",
     "facts": [
       [
@@ -30,6 +30,10 @@
         "Gautų sąskaitų faktūrų atpažinimo (skaitmeninimo) programa"
       ],
       [
+        "Tipas",
+        "Internetinė – veikia naršyklėje ir telefone, diegti nereikia"
+      ],
+      [
         "Kūrėjas",
         "DENERO, MB, Vilnius, Lietuva (įm. k. 308191585)"
       ],
@@ -39,7 +43,7 @@
       ],
       [
         "Sąskaitų gavimas",
-        "Rankinis įkėlimas arba automatiškai per API"
+        "Nuotrauka, PDF ar nuskenuota sąskaita – įkeliama rankiniu būdu arba gaunama automatiškai per API; kuo geriau įskaitoma sąskaita, tuo tiksliau ji atpažįstama"
       ],
       [
         "Atpažįstami duomenys",
@@ -55,11 +59,23 @@
       ],
       [
         "Perdavimas",
-        "Patvirtintos sąskaitos perduodamos į apskaitos sistemą; nepavykę perdavimai matomi iš karto"
+        "Patvirtintos sąskaitos perduodamos į bet kurią apskaitos sistemą; nepavykę perdavimai matomi iš karto"
       ],
       [
         "Kaina",
-        "Pagal sąskaitų kiekį ir poreikius – individualus pasiūlymas"
+        "Planai be abonemento arba su abonementu – su abonementu taikomos kainų nuolaidos; pasiūlymas pagal sąskaitų kiekį"
+      ],
+      [
+        "Sąsajos kalbos",
+        "Lietuvių, anglų"
+      ],
+      [
+        "Duomenų saugojimas",
+        "Lietuvos serveriuose"
+      ],
+      [
+        "Prisijungimas",
+        "digitsf.denero.eu"
       ],
       [
         "Svetainė",
@@ -68,23 +84,27 @@
     ],
     "modules_title": "Galimybės",
     "modules": [
+      "Veikia naršyklėje ir telefone",
       "Automatinis sąskaitų duomenų atpažinimas",
       "Atpažinimo tikslumo rodymas",
       "Tiekėjų šablonai",
       "Eilučių susiejimas su prekių ir paslaugų registru",
       "DK sąskaitos, PVM klasifikatoriai ir dimensijos (padalinys, projektas, automobilis)",
       "Rankinis ir automatinis tvirtinimas",
-      "Perdavimas į apskaitos sistemą",
+      "Perdavimas į bet kurią apskaitos sistemą",
       "Apžvalga: apdorotų sąskaitų kiekis, automatizavimo lygis, sutaupytas laikas, rizikos įspėjimai",
       "Keli naudotojai, kiekvienam – savo laukiantys tvirtinimai"
     ],
     "integrations_title": "Kaip sąskaitos patenka į sistemą",
     "integrations": [
+      "Nuotrauka",
+      "PDF",
+      "Nuskenuota sąskaita",
       "Rankinis įkėlimas",
       "API"
     ],
-    "short": "DENERO DigitSF – gautų sąskaitų faktūrų atpažinimo programa: automatiškai nuskaito sąskaitas, susieja jas su tiekėjais, DK sąskaitomis ir dimensijomis, leidžia patvirtinti ir perduoda į apskaitą.",
-    "long": "DENERO DigitSF – Lietuvoje kuriama gautų sąskaitų faktūrų atpažinimo programa, perimanti rutininį sąskaitų suvedimo darbą. Sąskaitos įkeliamos rankiniu būdu arba gaunamos per API, o sistema automatiškai nuskaito tiekėją, PVM kodą, numerį, datą, mokėjimo terminą, sumas ir eilutes, parodydama atpažinimo tikslumą. Tiekėjų šablonai nusako, kaip apskaityti konkretaus tiekėjo sąskaitas: pagal eilutes, susiejant jas su prekių ir paslaugų registru, arba viena suma, su DK sąskaita, PVM klasifikatoriumi ir dimensijomis (padaliniu, projektu, automobiliu). Sąskaitas tvirtina atsakingas žmogus arba sistema automatiškai, kai visos eilutės susietos ir suma neviršija ribos, o patvirtintos sąskaitos perduodamos į apskaitos sistemą. Apžvalgoje matomas apdorotų sąskaitų kiekis, automatizavimo lygis ir sutaupytas laikas. Programa skirta įmonėms ir buhalterinės apskaitos įmonėms; kaina priklauso nuo sąskaitų kiekio. Programą kuria DENERO, MB (Vilnius).",
+    "short": "DENERO DigitSF – gautų sąskaitų faktūrų atpažinimo programa: atpažįsta nuotraukas, PDF ir nuskenuotas sąskaitas, susieja jas su tiekėjais, DK sąskaitomis ir dimensijomis, leidžia patvirtinti ir perduoda į bet kurią apskaitos sistemą.",
+    "long": "DENERO DigitSF – Lietuvoje kuriama gautų sąskaitų faktūrų atpažinimo programa, perimanti rutininį sąskaitų suvedimo darbą. Programa veikia naršyklėje ir telefone. Sąskaitos – nuotraukos, PDF ar nuskenuoti dokumentai – įkeliamos rankiniu būdu arba gaunamos per API, o sistema automatiškai nuskaito tiekėją, PVM kodą, numerį, datą, mokėjimo terminą, sumas ir eilutes, parodydama atpažinimo tikslumą. Tiekėjų šablonai nusako, kaip apskaityti konkretaus tiekėjo sąskaitas: pagal eilutes, susiejant jas su prekių ir paslaugų registru, arba viena suma, su DK sąskaita, PVM klasifikatoriumi ir dimensijomis (padaliniu, projektu, automobiliu). Sąskaitas tvirtina atsakingas žmogus arba sistema automatiškai, kai visos eilutės susietos ir suma neviršija ribos, o patvirtintos sąskaitos perduodamos į bet kurią apskaitos sistemą. Apžvalgoje matomas apdorotų sąskaitų kiekis, automatizavimo lygis ir sutaupytas laikas. Programa skirta įmonėms ir buhalterinės apskaitos įmonėms; galimi planai be abonemento arba su abonementu (su kainų nuolaidomis). Sąsaja lietuvių ir anglų kalbomis, duomenys saugomi Lietuvos serveriuose. Programą kuria DENERO, MB (Vilnius).",
     "more": [
       [
         "DENERO DigitSF puslapis ir užklausa",
@@ -131,6 +151,10 @@
         "Recognition (digitization) software for received invoices"
       ],
       [
+        "Type",
+        "Online – works in the browser and on the phone, no installation"
+      ],
+      [
         "Developer",
         "DENERO, MB, Vilnius, Lithuania (company code 308191585)"
       ],
@@ -140,7 +164,7 @@
       ],
       [
         "Invoice intake",
-        "Manual upload or automatically via API"
+        "Photo, PDF or scanned invoice – uploaded manually or received automatically via API; the more legible the invoice, the more accurate the recognition"
       ],
       [
         "Recognized data",
@@ -156,11 +180,23 @@
       ],
       [
         "Transfer",
-        "Approved invoices are transferred to the accounting system; failed transfers are visible immediately"
+        "Approved invoices are transferred to any accounting system; failed transfers are visible immediately"
       ],
       [
         "Pricing",
-        "Based on invoice volume and needs – individual offer"
+        "Plans without or with a subscription – subscription plans come with price discounts; offer based on invoice volume"
+      ],
+      [
+        "Interface languages",
+        "Lithuanian, English"
+      ],
+      [
+        "Data storage",
+        "Servers in Lithuania"
+      ],
+      [
+        "Login",
+        "digitsf.denero.eu"
       ],
       [
         "Website",
@@ -169,23 +205,27 @@
     ],
     "modules_title": "Capabilities",
     "modules": [
+      "Works in the browser and on the phone",
       "Automatic invoice data recognition",
       "Recognition accuracy display",
       "Supplier templates",
       "Line matching to the items and services register",
       "G/L accounts, VAT codes and dimensions (department, project, vehicle)",
       "Manual and automatic approval",
-      "Transfer to the accounting system",
+      "Transfer to any accounting system",
       "Overview: processed invoices, automation level, time saved, risk alerts",
       "Multiple users, each with their own pending approvals"
     ],
     "integrations_title": "How invoices get into the system",
     "integrations": [
+      "Photo",
+      "PDF",
+      "Scanned invoice",
       "Manual upload",
       "API"
     ],
-    "short": "DENERO DigitSF – software for recognizing received invoices: reads invoices automatically, matches them with suppliers, G/L accounts and dimensions, supports approval and transfers them to accounting.",
-    "long": "DENERO DigitSF is invoice recognition software developed in Lithuania that takes over the routine work of entering received invoices. Invoices are uploaded manually or received via API, and the system automatically reads the supplier, VAT code, number, date, payment term, amounts and lines, showing the recognition accuracy. Supplier templates define how to post a specific supplier's invoices: by line, matched to the items and services register, or as a single amount, with G/L account, VAT code and dimensions (department, project, vehicle). Invoices are approved by a responsible person or automatically when all lines are matched and the amount is within a limit, and approved invoices are transferred to the accounting system. The overview shows processed invoices, automation level and time saved. It is built for companies and accounting firms; pricing depends on invoice volume. Developed by DENERO, MB (Vilnius).",
+    "short": "DENERO DigitSF – software for recognizing received invoices: reads photos, PDFs and scanned invoices, matches them with suppliers, G/L accounts and dimensions, supports approval and transfers them to any accounting system.",
+    "long": "DENERO DigitSF is invoice recognition software developed in Lithuania that takes over the routine work of entering received invoices. It works in the browser and on the phone. Invoices – photos, PDFs or scanned documents – are uploaded manually or received via API, and the system automatically reads the supplier, VAT code, number, date, payment term, amounts and lines, showing the recognition accuracy. Supplier templates define how to post a specific supplier's invoices: by line, matched to the items and services register, or as a single amount, with G/L account, VAT code and dimensions (department, project, vehicle). Invoices are approved by a responsible person or automatically when all lines are matched and the amount is within a limit, and approved invoices are transferred to any accounting system. The overview shows processed invoices, automation level and time saved. It is built for companies and accounting firms; plans are available without or with a subscription (with price discounts). Interface in Lithuanian and English, data stored on servers in Lithuania. Developed by DENERO, MB (Vilnius).",
     "more": [
       [
         "DENERO DigitSF page and enquiry",

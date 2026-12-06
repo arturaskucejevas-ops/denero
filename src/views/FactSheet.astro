@@ -20,7 +20,7 @@ const appLd = {
   '@context': 'https://schema.org', '@type': 'SoftwareApplication',
   name, description: f.long, url: new URL(isA ? (lang === 'lt' ? '/' : '/en/') : (lang === 'lt' ? '/sprendimai/denero-digitsf/' : '/en/solutions/denero-digitsf/'), site).href,
   applicationCategory: 'BusinessApplication', applicationSubCategory: isA ? (lang === 'lt' ? 'Apskaitos programa' : 'Accounting software') : (lang === 'lt' ? 'Sąskaitų faktūrų atpažinimo programa' : 'Invoice recognition software'),
-  operatingSystem: 'Web', countriesSupported: 'LT', ...(isA ? { inLanguage: ['lt', 'en'], installUrl: ap.login_url } : {}),
+  operatingSystem: 'Web', countriesSupported: 'LT', inLanguage: ['lt', 'en'], installUrl: isA ? ap.login_url : 'https://digitsf.denero.eu', ...(isA ? {} : { operatingSystem: 'Web, Android, iOS' }),
   featureList: f.modules.join(', '),
   author: { '@id': new URL('/#organization', site).href },
   publisher: { '@type': 'Organization', '@id': new URL('/#organization', site).href, name: settings.company_name, url: site.href },
