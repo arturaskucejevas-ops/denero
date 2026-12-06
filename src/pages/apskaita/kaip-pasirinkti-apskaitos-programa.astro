@@ -1,17 +1,19 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ap from '../../data/apskaita.json';
+import temos from '../../data/temos.json';
 import settings from '../../data/settings.json';
 import { routes, t } from '../../i18n/ui';
 const tr = t('lt');
 const site = Astro.site!;
 const path = '/apskaita/kaip-pasirinkti-apskaitos-programa/';
-const title = 'Kaip pasirinkti apskaitos programą įmonei: 11 kriterijų';
+const title = 'Kaip pasirinkti apskaitos programą įmonei: 12 kriterijų';
 const description = 'Kaip išsirinkti apskaitos programą įmonei: kaina, moduliai, i.VAZ, e. prekybos integracijos, vartotojai, debesų sprendimas ir perėjimas iš kitos sistemos.';
 const criteria = [
   { h: 'Internetinė ar diegiama programa', p: 'Internetinė (debesų) apskaitos programa veikia naršyklėje – nereikia diegti, atnaujinimai vyksta automatiškai, o dirbti galima iš bet kur. Diegiama programa reikalauja savo serverio ar kompiuterio priežiūros.', d: 'Internetinė – veikia naršyklėje, diegti nereikia.' },
   { h: 'Pritaikymas Lietuvos apskaitai', p: 'Programa turi atitikti Lietuvos reikalavimus: PVM sąskaitos faktūros, mokesčių ataskaitos, i.VAZ važtaraščiai, ilgalaikio turto nusidėvėjimas pagal VAS ir PMĮ.', d: 'Lietuviška programa: PVM, mokesčių ataskaitos, i.VAZ (Verslo planuose), nusidėvėjimas abiem knygoms.' },
   { h: 'Reikalingi moduliai', p: 'Įvertinkite, ko jums reikia šiandien ir prireiks po metų: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, sutartys, darbo užmokestis, gamyba.', d: 'Pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, avanso apyskaitos; papildomai – sutartys, personalas ir DU, gamyba.' },
+  { h: 'Personalas ir darbo užmokestis', p: 'Jei turite darbuotojų, patikrinkite, ar programoje galima tvarkyti personalą ir skaičiuoti darbo užmokestį. Kai DU yra toje pačioje sistemoje kaip ir buhalterija, nereikia atskiros programos, duomenų perkėlimo ir derinimo.', d: 'Personalo ir DU modulis Verslas ir Verslas+ planuose, kaina pagal darbuotojų skaičių – nuo 6 € / mėn..' },
   { h: 'Kaina ir kas į ją įeina', p: 'Palyginkite ne tik mėnesio kainą, bet ir kiek vartotojų įskaičiuota, kiek kainuoja papildomi vartotojai bei moduliai ir ar mokant už metus kaina mažesnė.', d: 'Nuo 5 € / mėn. + PVM; 3, 5 arba 10 vartotojų pagal planą; mokant už metus – apie 8 % pigiau.' },
   { h: 'Vartotojų skaičius ir teisės', p: 'Jei sistema naudosis buhalteris, vadovas ir kolegos, svarbu, kiek vartotojų įeina į planą ir ar galima riboti jų teises.', d: 'Startas – 3, Verslas – 5, Verslas+ – 10 vartotojų; papildomus galima pridėti.' },
   { h: 'El. prekybos ir mokėjimų integracijos', p: 'Jei parduodate internetu, patikrinkite, ar programa jungiasi su jūsų el. parduotuve ir mokėjimų sistemomis – tai sutaupo daug rankinio darbo.', d: 'WooCommerce, Shopify, PrestaShop, Paysera, Montonio ir integracijų API.' },
@@ -36,7 +38,7 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={routes.home.lt}>{tr('nav.apskaita')}</a> / Kaip pasirinkti apskaitos programą</nav>
       <span class="eyebrow">Gidas</span>
       <h1>{title}</h1>
-      <p>Apskaitos programa – vienas svarbiausių įmonės įrankių. Šie 11 kriterijų padės palyginti sistemas ir išsirinkti tą, kuri tiks jūsų įmonei ne tik šiandien, bet ir augant.</p>
+      <p>Apskaitos programa – vienas svarbiausių įmonės įrankių. Šie 12 kriterijų padės palyginti sistemas ir išsirinkti tą, kuri tiks jūsų įmonei ne tik šiandien, bet ir augant.</p>
     </div>
   </section>
   <section class="section">
@@ -59,6 +61,10 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
           <a class="btn btn--outline" href="/#planai">Planai ir kainos</a>
           <a class="btn btn--outline" href="/apskaita/apie/">Apie DENERO Apskaitą</a>
         </div>
+      </div>
+      <div class="related">
+        <h2>Plačiau apie funkcijas</h2>
+        <ul class="fact-list">{temos.map((x) => <li><a href={`/apskaita/${x.slug}/`}>{x.nav}</a></li>)}</ul>
       </div>
     </div>
   </section>

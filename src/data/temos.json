@@ -173,10 +173,10 @@
   },
   {
     "slug": "darbo-uzmokestis",
-    "nav": "Darbo užmokestis",
-    "title": "Darbo užmokesčio apskaita ir personalas apskaitos programoje",
-    "description": "Darbo užmokesčio (DU) skaičiavimas ir personalo apskaita vienoje sistemoje su buhaltere – kaip tai veikia apskaitos programoje DENERO Apskaita.",
-    "lead": "Darbo užmokestis – viena jautriausių apskaitos sričių: skaičiavimai turi būti tikslūs, o duomenys – saugūs. Kai DU ir personalas tvarkomi toje pačioje sistemoje kaip ir buhalterija, nereikia perkelti duomenų tarp programų.",
+    "nav": "Personalas ir darbo užmokestis",
+    "title": "Personalo ir darbo užmokesčio apskaita apskaitos programoje",
+    "description": "Personalo ir darbo užmokesčio (DU) apskaita toje pačioje sistemoje kaip buhalterija – be atskiros DU programos. DENERO Apskaita, modulis nuo 6 € / mėn.",
+    "lead": "Renkantis apskaitos programą, vienas svarbiausių klausimų – ar joje galima tvarkyti personalą ir skaičiuoti darbo užmokestį. Kai DU ir personalas yra toje pačioje sistemoje kaip ir buhalterija, nereikia atskiros programos, duomenų perkėlimo ir derinimo.",
     "sections": [
       {
         "h": "Ką apima darbo užmokesčio apskaita",
@@ -190,18 +190,30 @@
         "p": [
           "Kai darbo užmokestis skaičiuojamas toje pačioje sistemoje, DU sąnaudos ir įsipareigojimai iškart patenka į buhalteriją, nereikia importuoti failų iš atskiros programos ir lengviau suderinti duomenis."
         ]
+      },
+      {
+        "h": "Kiek kainuoja personalo ir DU modulis",
+        "p": [
+          "DENERO Apskaitoje personalas ir darbo užmokestis – modulis, kurį galima pridėti prie Verslas ir Verslas+ planų. Kaina priklauso nuo darbuotojų skaičiaus: iki 5 darbuotojų – 6 € / mėn. + PVM, mokant už metus – pigiau. Tikslias kainas pagal darbuotojų skaičių rasite skiltyje „Planai ir kainos“."
+        ]
       }
     ],
     "denero": [
-      "Darbo užmokestis ir personalas (papildomas modulis)",
+      "Personalo ir darbo užmokesčio apskaita toje pačioje sistemoje kaip buhalterija",
+      "Nereikia atskiros DU programos ir duomenų perkėlimo",
+      "Modulis Verslas ir Verslas+ planuose",
+      "Kaina pagal darbuotojų skaičių – nuo 6 € / mėn. + PVM",
       "Didžioji knyga ir sąskaitų planas",
-      "Duomenys saugomi Lietuvos serveriuose",
-      "Planuose įskaičiuoti keli vartotojai"
+      "Duomenys saugomi Lietuvos serveriuose"
     ],
     "faq": [
       {
         "q": "Ar DENERO Apskaitoje galima skaičiuoti darbo užmokestį?",
-        "a": "Taip. Darbo užmokestis ir personalas – DENERO Apskaitos modulis, kurį galima pridėti prie plano."
+        "a": "Taip. Personalas ir darbo užmokestis – DENERO Apskaitos modulis, kurį galima pridėti prie Verslas ir Verslas+ planų."
+      },
+      {
+        "q": "Kiek kainuoja DU ir personalo modulis?",
+        "a": "Kaina priklauso nuo darbuotojų skaičiaus: iki 5 darbuotojų – 6 € / mėn. + PVM. Kitas kainas rasite skiltyje „Planai ir kainos“."
       },
       {
         "q": "Ar darbo užmokestis patenka į buhalteriją automatiškai?",
@@ -218,7 +230,7 @@
         "/apskaita/buhalterine-apskaita-internete/"
       ]
     ],
-    "seo_title": "Darbo užmokesčio apskaita – DENERO Apskaita"
+    "seo_title": "Personalo ir darbo užmokesčio (DU) apskaita"
   },
   {
     "slug": "ilgalaikis-turtas-ir-atsargos",

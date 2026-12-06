@@ -36,6 +36,10 @@
         "Kelios įmonės vienoje paskyroje – tinka apskaitos biurams"
       ],
       [
+        "Personalas ir DU",
+        "Darbo užmokesčio ir personalo apskaita toje pačioje sistemoje – modulis Verslas ir Verslas+ planuose, nuo 6 € / mėn. + PVM (pagal darbuotojų skaičių)"
+      ],
+      [
         "Kaina",
         "Nuo 5 € / mėn. + PVM (Startas), 10 € (Verslas), 18 € (Verslas+), individualus planas"
       ],
@@ -92,9 +96,9 @@
     ],
     "texts_title": "Aprašymai kopijuoti (katalogams, straipsniams)",
     "short_label": "Trumpas aprašymas",
-    "short": "DENERO Apskaita – lietuviška internetinė apskaitos programa įmonėms: pirkimai, pardavimai, atsargos, ilgalaikis turtas ir mokesčių ataskaitos vienoje sistemoje. Nuo 5 € / mėn.",
+    "short": "DENERO Apskaita – lietuviška internetinė apskaitos programa įmonėms: pirkimai, pardavimai, atsargos, ilgalaikis turtas, darbo užmokestis ir personalas ir mokesčių ataskaitos vienoje sistemoje. Nuo 5 € / mėn.",
     "long_label": "Išsamus aprašymas",
-    "long": "DENERO Apskaita – Lietuvoje kuriama internetinė apskaitos programa, skirta įmonių finansinei apskaitai ir kasdienėms apskaitos operacijoms. Sistema veikia naršyklėje ir apima pirkimus, pardavimus, PVM sąskaitų faktūrų išrašymą, periodines sąskaitas iš sutarčių, gautinas ir mokėtinas sumas, atsargas, ilgalaikį turtą su nusidėvėjimu abiem knygoms (VAS ir PMĮ), kasą, avanso apyskaitas, mokėjimų paketus ir mokesčių ataskaitas, įskaitant i.VAZ. DENERO Apskaita integruojasi su WooCommerce, Shopify, PrestaShop, Paysera ir Montonio, turi integracijų API. Duomenys saugomi Lietuvos serveriuose, o perėjimą iš bet kurios kitos apskaitos sistemos padedame įgyvendinti. Planai – nuo 5 € per mėnesį be PVM, demo įmonę galima išbandyti 1 mėnesį nemokamai. Programą kuria DENERO, MB (Vilnius).",
+    "long": "DENERO Apskaita – Lietuvoje kuriama internetinė apskaitos programa, skirta įmonių finansinei apskaitai ir kasdienėms apskaitos operacijoms. Sistema veikia naršyklėje ir apima pirkimus, pardavimus, PVM sąskaitų faktūrų išrašymą, periodines sąskaitas iš sutarčių, gautinas ir mokėtinas sumas, atsargas, ilgalaikį turtą su nusidėvėjimu abiem knygoms (VAS ir PMĮ), kasą, avanso apyskaitas, darbo užmokesčio ir personalo apskaitą, mokėjimų paketus ir mokesčių ataskaitas, įskaitant i.VAZ. DENERO Apskaita integruojasi su WooCommerce, Shopify, PrestaShop, Paysera ir Montonio, turi integracijų API. Duomenys saugomi Lietuvos serveriuose, o perėjimą iš bet kurios kitos apskaitos sistemos padedame įgyvendinti. Planai – nuo 5 € per mėnesį be PVM, demo įmonę galima išbandyti 1 mėnesį nemokamai. Programą kuria DENERO, MB (Vilnius).",
     "brand_title": "Logotipai",
     "brand_dark": "Logotipas (šviesiam fonui), SVG",
     "brand_light": "Logotipas (tamsiam fonui), SVG",
@@ -153,6 +157,10 @@
         "Multiple companies in one account – suitable for accounting firms"
       ],
       [
+        "HR and payroll",
+        "Payroll and HR in the same system – module for Business and Business+ plans, from €6 / month excl. VAT (based on number of employees)"
+      ],
+      [
         "Price",
         "From €5 / month + VAT (Start), €10 (Business), €18 (Business+), custom plan"
       ],
@@ -209,9 +217,9 @@
     ],
     "texts_title": "Descriptions to copy (for directories and articles)",
     "short_label": "Short description",
-    "short": "DENERO Apskaita is Lithuanian online accounting software for companies: purchases, sales, inventory, fixed assets and tax reports in one system. From €5 / month.",
+    "short": "DENERO Apskaita is Lithuanian online accounting software for companies: purchases, sales, inventory, fixed assets, payroll and HR and tax reports in one system. From €5 / month.",
     "long_label": "Full description",
-    "long": "DENERO Apskaita is online accounting software developed in Lithuania for company financial accounting and everyday accounting operations. It runs in the browser and covers purchases, sales, VAT invoicing, recurring invoices from contracts, receivables and payables, inventory, fixed assets with depreciation in two books, cash desk, advance reports, payment batches and tax reports including i.VAZ e-waybills. DENERO Apskaita integrates with WooCommerce, Shopify, PrestaShop, Paysera and Montonio and offers an integration API. Data is stored on servers in Lithuania, and we help migrate from any other accounting system. Plans start at €5 per month excl. VAT, and a demo company can be tried free for 1 month. It is developed by DENERO, MB (Vilnius).",
+    "long": "DENERO Apskaita is online accounting software developed in Lithuania for company financial accounting and everyday accounting operations. It runs in the browser and covers purchases, sales, VAT invoicing, recurring invoices from contracts, receivables and payables, inventory, fixed assets with depreciation in two books, cash desk, advance reports, payroll and HR, payment batches and tax reports including i.VAZ e-waybills. DENERO Apskaita integrates with WooCommerce, Shopify, PrestaShop, Paysera and Montonio and offers an integration API. Data is stored on servers in Lithuania, and we help migrate from any other accounting system. Plans start at €5 per month excl. VAT, and a demo company can be tried free for 1 month. It is developed by DENERO, MB (Vilnius).",
     "brand_title": "Logos",
     "brand_dark": "Logo (for light backgrounds), SVG",
     "brand_light": "Logo (for dark backgrounds), SVG",

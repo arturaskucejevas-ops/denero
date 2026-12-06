@@ -5,7 +5,7 @@
   "lt": {
     "eyebrow": "Lietuviška apskaitos programa",
     "title": "Apskaitos programa, kuri dirba už jus",
-    "text": "DENERO Apskaita – lietuviška internetinė apskaitos programa įmonėms: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, mokesčių ataskaitos ir el. prekybos integracijos. Planai nuo 5 € per mėnesį, išbandykite 1 mėnesį nemokamai.",
+    "text": "DENERO Apskaita – lietuviška internetinė apskaitos programa įmonėms: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, darbo užmokestis ir personalas, mokesčių ataskaitos ir el. prekybos integracijos. Planai nuo 5 € per mėnesį, išbandykite 1 mėnesį nemokamai.",
     "login": "Prisijungti",
     "see_plans": "Peržiūrėti planus",
     "trust": [
@@ -14,14 +14,19 @@
       "Pagalba lietuvių kalba"
     ],
     "seo_title": "DENERO Apskaita – lietuviška apskaitos programa",
-    "seo_description": "Lietuviška internetinė apskaitos programa įmonėms: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, i.VAZ. Nuo 5 € / mėn., 1 mėn. nemokamai.",
+    "seo_description": "Lietuviška internetinė apskaitos programa įmonėms: pirkimai, pardavimai, atsargos, ilgalaikis turtas, kasa, DU ir personalas, i.VAZ. Nuo 5 € / mėn., 1 mėn. nemokamai.",
     "features_title": "Apskaitos moduliai vienoje sistemoje",
-    "features_text": "Viskas, ko reikia kasdienei įmonės apskaitai – nuo pirkimų ir pardavimų iki mokesčių ataskaitų ir el. prekybos integracijų.",
+    "features_text": "Viskas, ko reikia kasdienei įmonės apskaitai – nuo pirkimų ir pardavimų, personalo ir darbo užmokesčio iki mokesčių ataskaitų ir el. prekybos integracijų.",
     "features": [
       {
         "icon": "doc",
         "title": "Pirkimai ir pardavimai",
         "text": "Pirkimo ir pardavimo dokumentai, klientai ir tiekėjai – vienoje tvarkingoje vietoje."
+      },
+      {
+        "icon": "users",
+        "title": "Personalas ir darbo užmokestis",
+        "text": "Darbuotojai, darbo užmokesčio skaičiavimas ir personalo apskaita toje pačioje sistemoje kaip ir buhalterija – nereikia atskiros DU programos. Verslo planuose, nuo 6 € / mėn."
       },
       {
         "icon": "database",
@@ -52,11 +57,6 @@
         "icon": "code",
         "title": "El. prekybos ir mokėjimų integracijos",
         "text": "WooCommerce, Shopify, PrestaShop, Paysera, Montonio ir integracijų API."
-      },
-      {
-        "icon": "users",
-        "title": "Personalas ir darbo užmokestis",
-        "text": "Papildomas modulis darbuotojų ir darbo užmokesčio apskaitai."
       },
       {
         "icon": "support",
@@ -285,6 +285,10 @@
         "a": "DENERO Apskaitą kuria ir vysto lietuviška įmonė DENERO, MB (Vilnius). Tai savarankiška apskaitos programa, o ne buhalterinės apskaitos paslauga."
       },
       {
+        "q": "Ar DENERO Apskaitoje yra personalo ir darbo užmokesčio apskaita?",
+        "a": "Taip. Personalas ir darbo užmokestis – DENERO Apskaitos modulis, kurį galima pridėti prie Verslas ir Verslas+ planų. Kaina priklauso nuo darbuotojų skaičiaus: iki 5 darbuotojų – 6 € / mėn. + PVM. DU ir personalas tvarkomi toje pačioje sistemoje kaip ir buhalterija, todėl nereikia atskiros DU programos."
+      },
+      {
         "q": "Ar galima DENERO Apskaitą išbandyti nemokamai?",
         "a": "Taip. Prisijungimo lange paspauskite „Išbandyti demo įmonę“ – 1 mėnesį nemokamai galite naudotis sistema su pavyzdiniais duomenimis be registracijos. Kai būsite pasiruošę, paspauskite „Registruotis“, užregistruokite savo įmonę ir pasirinkite planą."
       },
@@ -354,7 +358,7 @@
   "en": {
     "eyebrow": "Lithuanian accounting software",
     "title": "Accounting software that works for you",
-    "text": "DENERO Apskaita is Lithuanian online accounting software for companies: purchases, sales, inventory, fixed assets, cash desk, tax reports and e-commerce integrations. Plans from €5 per month, try it free for 1 month.",
+    "text": "DENERO Apskaita is Lithuanian online accounting software for companies: purchases, sales, inventory, fixed assets, cash desk, payroll and HR, tax reports and e-commerce integrations. Plans from €5 per month, try it free for 1 month.",
     "login": "Log in",
     "see_plans": "View plans",
     "trust": [
@@ -363,14 +367,19 @@
       "Support in Lithuanian and English"
     ],
     "seo_title": "DENERO Apskaita – Lithuanian accounting software",
-    "seo_description": "Lithuanian online accounting software for companies: purchases, sales, inventory, fixed assets, cash desk, i.VAZ. From €5 / month, 1 month free.",
+    "seo_description": "Lithuanian online accounting software for companies: purchases, sales, inventory, fixed assets, cash desk, payroll, i.VAZ. From €5 / month, 1 month free.",
     "features_title": "Accounting modules in one system",
-    "features_text": "Everything you need for everyday company accounting – from purchases and sales to tax reports and e-commerce integrations.",
+    "features_text": "Everything you need for everyday company accounting – from purchases and sales, HR and payroll to tax reports and e-commerce integrations.",
     "features": [
       {
         "icon": "doc",
         "title": "Purchases and sales",
         "text": "Purchase and sales documents, customers and suppliers in one tidy place."
+      },
+      {
+        "icon": "users",
+        "title": "HR and payroll",
+        "text": "Employees, payroll calculation and HR records in the same system as your bookkeeping – no separate payroll software needed. In Business plans, from €6 / month."
       },
       {
         "icon": "database",
@@ -401,11 +410,6 @@
         "icon": "code",
         "title": "E-commerce and payment integrations",
         "text": "WooCommerce, Shopify, PrestaShop, Paysera, Montonio and an integration API."
-      },
-      {
-        "icon": "users",
-        "title": "HR and payroll",
-        "text": "An add-on module for employee and payroll accounting."
       },
       {
         "icon": "support",
@@ -632,6 +636,10 @@
       {
         "q": "Who develops DENERO Apskaita?",
         "a": "DENERO Apskaita is developed by the Lithuanian company DENERO, MB (Vilnius). It is standalone accounting software, not an accounting service."
+      },
+      {
+        "q": "Does DENERO Apskaita include HR and payroll?",
+        "a": "Yes. HR and payroll is a DENERO Apskaita module that can be added to the Business and Business+ plans. The price depends on the number of employees: up to 5 employees – €6 / month excl. VAT. Payroll and HR are handled in the same system as bookkeeping, so no separate payroll software is needed."
       },
       {
         "q": "Can I try DENERO Apskaita for free?",
